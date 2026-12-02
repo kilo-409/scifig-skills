@@ -1,2 +1,0 @@
-https://github.com/kilo-409/scifig-skills/tree/main/schematic
-SKILL.md

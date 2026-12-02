@@ -1,0 +1,416 @@
+{
+ "case_id": "example-lac-operon",
+ "status": "success",
+ "figure_kind": "relationship_schematic",
+ "primary_result": {
+  "artifacts": {
+   "svg": "figures/fig1.svg",
+   "pdf": "figures/fig1.pdf",
+   "png": "figures/fig1.png",
+   "tiff": "figures/fig1.tif"
+  },
+  "canvas_mm": [
+   180.0,
+   141.1
+  ],
+  "entities": 8,
+  "relations": 7,
+  "groups": 2,
+  "validation": {
+   "entities": 8,
+   "relations": 7,
+   "groups": 2,
+   "relation_types": [
+    "activate",
+    "catalyze",
+    "inhibit",
+    "sequence",
+    "transport"
+   ],
+   "verified_evidence": 15,
+   "evidence_rows": 15
+  }
+ },
+ "evidence": [
+  {
+   "element": "entity:E1",
+   "label": "Lactose",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "培养基中的乳糖经 lacY 编码的渗透酶 LacY 转运进入细胞",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E2",
+   "label": "LacY",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "lacY 编码的渗透酶 LacY 转运进入细胞",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E3",
+   "label": "LacZ",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "β-半乳糖苷酶（LacZ）将乳糖转化为异乳糖",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E4",
+   "label": "Allolactose",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "将乳糖转化为异乳糖（allolactose）",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E5",
+   "label": "LacI",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "阻遏蛋白 LacI 结合于 lac 操纵基因",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E6",
+   "label": "CAP–cAMP",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "CAP–cAMP 复合物结合于启动子上游并激活转录",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E7",
+   "label": "lacZYA",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "抑制 lacZYA 的转录",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E8",
+   "label": "Transcription",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "RNA 聚合酶转录 lacZYA",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R1",
+   "label": "E1->E2",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "乳糖经 lacY 编码的渗透酶 LacY 转运进入细胞",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R2",
+   "label": "E2->E3",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "进入细胞后，β-半乳糖苷酶（LacZ）",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R3",
+   "label": "E3->E4",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "β-半乳糖苷酶（LacZ）将乳糖转化为异乳糖",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R4",
+   "label": "E5->E7",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "抑制 lacZYA 的转录",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R5",
+   "label": "E4->E5",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "异乳糖结合 LacI，降低其对操纵基因的亲和力",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R6",
+   "label": "E6->E7",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "CAP–cAMP 复合物结合于启动子上游并激活转录",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R7",
+   "label": "E7->E8",
+   "source": "lac_operon.md",
+   "locator": "p1",
+   "quote": "启动子空闲时，RNA 聚合酶转录 lacZYA",
+   "status": "verified",
+   "detail": ""
+  }
+ ],
+ "data_mapping": {
+  "entities": {
+   "E1": [
+    7.82,
+    14.18,
+    16.0,
+    9.0
+   ],
+   "E2": [
+    41.63,
+    28.75,
+    16.0,
+    9.0
+   ],
+   "E3": [
+    74.63,
+    35.58,
+    16.0,
+    9.0
+   ],
+   "E4": [
+    107.63,
+    35.58,
+    17.94,
+    9.0
+   ],
+   "E5": [
+    7.0,
+    68.33,
+    16.0,
+    9.0
+   ],
+   "E6": [
+    7.0,
+    43.33,
+    17.63,
+    9.0
+   ],
+   "E7": [
+    40.0,
+    68.33,
+    16.0,
+    9.0
+   ],
+   "E8": [
+    73.0,
+    68.33,
+    20.81,
+    9.0
+   ]
+  },
+  "legend": {
+   "relation_types": [
+    "activate",
+    "catalyze",
+    "inhibit",
+    "sequence",
+    "transport"
+   ],
+   "entries": [
+    {
+     "type": "activate",
+     "glyph": "→",
+     "label": "促进"
+    },
+    {
+     "type": "catalyze",
+     "glyph": "⇢",
+     "label": "催化"
+    },
+    {
+     "type": "inhibit",
+     "glyph": "⊣",
+     "label": "抑制"
+    },
+    {
+     "type": "sequence",
+     "glyph": "→",
+     "label": "时序"
+    },
+    {
+     "type": "transport",
+     "glyph": "⇢",
+     "label": "转运"
+    }
+   ]
+  }
+ },
+ "export_checks": {
+  "overall": "pass",
+  "dpi": 600,
+  "formats": [
+   "svg",
+   "pdf",
+   "png",
+   "tiff"
+  ],
+  "items": [
+   {
+    "check": "style.min_font",
+    "status": "pass",
+    "detail": "body font 7.2 pt (journal floor 6 pt)",
+    "severity": "fail"
+   },
+   {
+    "check": "style.min_stroke",
+    "status": "pass",
+    "detail": "relation stroke 0.85 pt",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.text_is_text",
+    "status": "pass",
+    "detail": "24 <text> elements, 0 empty; text left selectable",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.font_declared",
+    "status": "pass",
+    "detail": "font-family declared: ['Noto Sans CJK SC', 'NotoSans-Regular']",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.element_ids",
+    "status": "pass",
+    "detail": "missing element ids: nodes=[] edges=[]",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.layers",
+    "status": "pass",
+    "detail": "layer groups: ['layer-containers', 'layer-nodes', 'layer-edges', 'layer-labels']",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.physical_size",
+    "status": "pass",
+    "detail": "180.0 x 141.1 mm (canvas 180.0 x 141.1)",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.no_outlined_text",
+    "status": "pass",
+    "detail": "no <font>/glyph definitions embedded",
+    "severity": "fail"
+   },
+   {
+    "check": "layout.no_overlap",
+    "status": "pass",
+    "detail": "no entity box overlaps",
+    "severity": "fail"
+   },
+   {
+    "check": "pdf.selectable_text",
+    "status": "pass",
+    "detail": "9/9 labels recoverable from PDF text layer; missing=[]",
+    "severity": "fail"
+   },
+   {
+    "check": "pdf.fonts_embedded",
+    "status": "pass",
+    "detail": "2 fonts, embedded=True; names/types=['yes']",
+    "severity": "fail"
+   },
+   {
+    "check": "pdf.page_size",
+    "status": "pass",
+    "detail": "180.0 x 141.1 mm (expected 180.0 x 141.1)",
+    "severity": "fail"
+   },
+   {
+    "check": "png.dpi",
+    "status": "pass",
+    "detail": "600 dpi (target 600)",
+    "severity": "fail"
+   },
+   {
+    "check": "png.mode",
+    "status": "pass",
+    "detail": "mode=RGB",
+    "severity": "fail"
+   },
+   {
+    "check": "png.pixels",
+    "status": "pass",
+    "detail": "4251x3333 px (expected ~4252x3333 at 600 dpi)",
+    "severity": "fail"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "path": "materials/lac_operon.md",
+   "kind": "text",
+   "sha256": "fad1fd103fbcf0765757fc1003f1ab8cd881da87af5bf2beea7146bc6928e527",
+   "method": "utf-8",
+   "note": ""
+  }
+ ],
+ "uncertainty": [],
+ "change_log": [
+  {
+   "revision": 1,
+   "action": "created",
+   "detail": "rendered from spec.json",
+   "artifacts": [
+    "fig1.svg",
+    "fig1.pdf",
+    "fig1.png",
+    "fig1.tif"
+   ]
+  }
+ ],
+ "limits": [
+  "output_contract fields not resolvable by name were left null and listed in unmapped_contract_fields rather than filled with guessed content"
+ ],
+ "generated_by": {
+  "tool": "scifig",
+  "version": "1.0.0",
+  "scripts": "scripts/*.py",
+  "python": "3.12.4"
+ },
+ "editable_source": "figures/fig1.svg",
+ "vector_export": null,
+ "raster_preview": "figures/fig1.png",
+ "unmapped_contract_fields": [
+  "vector_export"
+ ],
+ "output_contract_raw": {
+  "editable_source": "path to layered SVG",
+  "vector_export": "path to PDF",
+  "raster_preview": "path to PNG",
+  "evidence": "array of element->source records",
+  "export_checks": "object"
+ },
+ "summary": "relationship_schematic with 8 entities and 7 typed relations; status=success",
+ "constraints": {
+  "dpi": 600,
+  "formats": [
+   "pdf",
+   "png",
+   "svg"
+  ]
+ },
+ "source_text_dump": "evidence/source_text.md"
+}
