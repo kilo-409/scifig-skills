@@ -1,0 +1,4 @@
+genotype,control,lps,control_sd,lps_sd
+WT,1.00,1.85,0.08,0.12
+hetero,0.72,1.10,0.06,0.09
+KO,0.31,0.44,0.05,0.07

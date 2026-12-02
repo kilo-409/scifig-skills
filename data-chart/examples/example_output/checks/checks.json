@@ -1,0 +1,114 @@
+{
+ "overall": "pass",
+ "dpi": 600,
+ "formats": [
+  "svg",
+  "pdf",
+  "png",
+  "tiff"
+ ],
+ "items": [
+  {
+   "check": "marks.roundtrip",
+   "status": "pass",
+   "detail": "6/6 marks re-read from SVG within 0.2% of the source value (max rel err 0.00e+00)",
+   "severity": "fail"
+  },
+  {
+   "check": "legend.series_alignment",
+   "status": "pass",
+   "detail": "panel -: plotted series ['Control', 'LPS'] vs legend entries ['Control', 'LPS']",
+   "severity": "fail"
+  },
+  {
+   "check": "axis.unit_in_label",
+   "status": "pass",
+   "detail": "panel -: unit 'a.u.' present in axis label 'Relative expression (a.u.)'",
+   "severity": "fail"
+  },
+  {
+   "check": "axis.range_covers_data",
+   "status": "pass",
+   "detail": "panel -: data 0.31..1.85, axis 0..2.069",
+   "severity": "warn"
+  },
+  {
+   "check": "errorbars.semantics",
+   "status": "pass",
+   "detail": "6 error bars, semantics='sd'",
+   "severity": "fail"
+  },
+  {
+   "check": "errorbars.sample_size",
+   "status": "pass",
+   "detail": "n declared: 3",
+   "severity": "warn"
+  },
+  {
+   "check": "data.missing_values",
+   "status": "pass",
+   "detail": "no empty cells in source table",
+   "severity": "fail"
+  },
+  {
+   "check": "label.entity_in_materials",
+   "status": "pass",
+   "detail": "3 category labels found in materials",
+   "severity": "fail"
+  },
+  {
+   "check": "annotations.tick_overlap",
+   "status": "pass",
+   "detail": "axis 1: 0 overlapping x tick label pair(s)",
+   "severity": "warn"
+  },
+  {
+   "check": "svg.text_is_text",
+   "status": "pass",
+   "detail": "12 <text> elements (axis/legend labels stay editable)",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.mark_ids",
+   "status": "pass",
+   "detail": "6 mark groups with stable ids for 6 marks",
+   "severity": "warn"
+  },
+  {
+   "check": "svg.no_outlined_text",
+   "status": "pass",
+   "detail": "no glyph outlines embedded",
+   "severity": "fail"
+  },
+  {
+   "check": "pdf.text_recoverable",
+   "status": "pass",
+   "detail": "12/12 labels readable from PDF; missing=[]",
+   "severity": "fail"
+  },
+  {
+   "check": "pdf.fonts_embedded",
+   "status": "pass",
+   "detail": "1 font(s), unembedded=0",
+   "severity": "fail"
+  },
+  {
+   "check": "png.dpi",
+   "status": "pass",
+   "detail": "600 dpi (target 600)",
+   "severity": "fail"
+  },
+  {
+   "check": "png.mode",
+   "status": "pass",
+   "detail": "mode=RGB",
+   "severity": "warn"
+  },
+  {
+   "check": "png.pixels",
+   "status": "pass",
+   "detail": "2102x1464 px, expected ~2102x1465",
+   "severity": "warn"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "case_id": "example-source-value-chart",
+ "task": "EXAMPLE ONLY: plot relative expression of control vs LPS across three genotypes, with SD error bars, as a single-column (89 mm) figure.",
+ "output_contract": {
+  "editable_source": "path to layered SVG",
+  "vector_export": "path to PDF",
+  "mark_table": "table mapping each mark to its source cell",
+  "export_checks": "object"
+ }
+}

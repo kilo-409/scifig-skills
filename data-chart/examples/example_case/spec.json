@@ -1,0 +1,17 @@
+{
+ "case_id": "example-source-value-chart",
+ "figure_id": "fig1",
+ "kind": "chart",
+ "chart": {
+  "type": "grouped_bar",
+  "data": {"path": "data.csv"},
+  "x": {"column": "genotype", "label": "Genotype", "order": ["WT", "hetero", "KO"]},
+  "y": {"columns": ["control", "lps"], "labels": ["Control", "LPS"],
+        "label": "Relative expression", "unit": "a.u."},
+  "error": {"columns": {"control": "control_sd", "lps": "lps_sd"},
+            "semantics": "sd", "n": 3},
+  "legend": {"show": true, "position": "upper left"},
+  "style": "nature",
+  "size_mm": [89, 62]
+ }
+}

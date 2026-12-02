@@ -1,0 +1,7 @@
+mark_id,panel,series,row,column,source_value,recovered,rel_error,status
+m1_s0_p0,,Control,0,control,1.0,1.0,0.0,match
+m1_s0_p1,,Control,1,control,0.72,0.72,0.0,match
+m1_s0_p2,,Control,2,control,0.31,0.31,0.0,match
+m1_s1_p0,,LPS,0,lps,1.85,1.85,0.0,match
+m1_s1_p1,,LPS,1,lps,1.1,1.1,0.0,match
+m1_s1_p2,,LPS,2,lps,0.44,0.44,0.0,match

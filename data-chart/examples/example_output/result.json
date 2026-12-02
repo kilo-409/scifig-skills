@@ -1,0 +1,550 @@
+{
+ "case_id": "example-source-value-chart",
+ "status": "success",
+ "figure_kind": "chart",
+ "figure_type": "grouped_bar",
+ "primary_result": {
+  "artifacts": {
+   "svg": "figures/fig1.svg",
+   "pdf": "figures/fig1.pdf",
+   "png": "figures/fig1.png",
+   "tiff": "figures/fig1.tif"
+  },
+  "size_mm": [
+   89.0,
+   62.0
+  ],
+  "marks_total": 6,
+  "marks_matched": 6,
+  "max_rel_error": 0
+ },
+ "data_mapping": {
+  "data": {
+   "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/session-files/aea5507e-5b4a-4180-9266-ff67f6107736/bohrium/submission-chart/examples/example_case/data.csv",
+   "sha256": "0d26e42b540fbfd3a63ca898d28e8e7e575ebe35fea18e3927ecfcaad4833e8f",
+   "rows": 3,
+   "columns": [
+    "genotype",
+    "control",
+    "lps",
+    "control_sd",
+    "lps_sd"
+   ],
+   "encoding": "utf-8-sig",
+   "missing_per_column": {
+    "genotype": 0,
+    "control": 0,
+    "lps": 0,
+    "control_sd": 0,
+    "lps_sd": 0
+   }
+  },
+  "x": {
+   "column": "genotype",
+   "label": "Genotype",
+   "order": [
+    "WT",
+    "hetero",
+    "KO"
+   ]
+  },
+  "series": [
+   "Control",
+   "LPS"
+  ],
+  "y_columns": [
+   "control",
+   "lps"
+  ],
+  "unit": "a.u.",
+  "legend_entries": [
+   "Control",
+   "LPS"
+  ],
+  "axes": [
+   {
+    "panel": null,
+    "type": "grouped_bar",
+    "xlim": [
+     -0.529,
+     2.5289999999999995
+    ],
+    "ylim": [
+     0.0,
+     2.0685000000000002
+    ],
+    "xscale": "linear",
+    "yscale": "linear",
+    "xlabel": "Genotype",
+    "ylabel": "Relative expression (a.u.)",
+    "yticks": [
+     [
+      0.0,
+      "0.0"
+     ],
+     [
+      0.5,
+      "0.5"
+     ],
+     [
+      1.0,
+      "1.0"
+     ],
+     [
+      1.5,
+      "1.5"
+     ],
+     [
+      2.0,
+      "2.0"
+     ]
+    ],
+    "xticks": [
+     [
+      0.0,
+      "WT"
+     ],
+     [
+      1.0,
+      "hetero"
+     ],
+     [
+      2.0,
+      "KO"
+     ]
+    ]
+   }
+  ]
+ },
+ "mark_table": {
+  "data": {
+   "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/session-files/aea5507e-5b4a-4180-9266-ff67f6107736/bohrium/submission-chart/examples/example_case/data.csv",
+   "sha256": "0d26e42b540fbfd3a63ca898d28e8e7e575ebe35fea18e3927ecfcaad4833e8f",
+   "rows": 3,
+   "columns": [
+    "genotype",
+    "control",
+    "lps",
+    "control_sd",
+    "lps_sd"
+   ],
+   "encoding": "utf-8-sig",
+   "missing_per_column": {
+    "genotype": 0,
+    "control": 0,
+    "lps": 0,
+    "control_sd": 0,
+    "lps_sd": 0
+   }
+  },
+  "x": {
+   "column": "genotype",
+   "label": "Genotype",
+   "order": [
+    "WT",
+    "hetero",
+    "KO"
+   ]
+  },
+  "series": [
+   "Control",
+   "LPS"
+  ],
+  "y_columns": [
+   "control",
+   "lps"
+  ],
+  "unit": "a.u.",
+  "legend_entries": [
+   "Control",
+   "LPS"
+  ],
+  "axes": [
+   {
+    "panel": null,
+    "type": "grouped_bar",
+    "xlim": [
+     -0.529,
+     2.5289999999999995
+    ],
+    "ylim": [
+     0.0,
+     2.0685000000000002
+    ],
+    "xscale": "linear",
+    "yscale": "linear",
+    "xlabel": "Genotype",
+    "ylabel": "Relative expression (a.u.)",
+    "yticks": [
+     [
+      0.0,
+      "0.0"
+     ],
+     [
+      0.5,
+      "0.5"
+     ],
+     [
+      1.0,
+      "1.0"
+     ],
+     [
+      1.5,
+      "1.5"
+     ],
+     [
+      2.0,
+      "2.0"
+     ]
+    ],
+    "xticks": [
+     [
+      0.0,
+      "WT"
+     ],
+     [
+      1.0,
+      "hetero"
+     ],
+     [
+      2.0,
+      "KO"
+     ]
+    ]
+   }
+  ]
+ },
+ "svg_verify": "data/svg_verify.json",
+ "evidence": [
+  {
+   "mark_id": "m1_s0_p0",
+   "series": "Control",
+   "row": 0,
+   "column": "control",
+   "value": 1.0,
+   "recovered": 1.0,
+   "status": "match"
+  },
+  {
+   "mark_id": "m1_s0_p1",
+   "series": "Control",
+   "row": 1,
+   "column": "control",
+   "value": 0.72,
+   "recovered": 0.72,
+   "status": "match"
+  },
+  {
+   "mark_id": "m1_s0_p2",
+   "series": "Control",
+   "row": 2,
+   "column": "control",
+   "value": 0.31,
+   "recovered": 0.31,
+   "status": "match"
+  },
+  {
+   "mark_id": "m1_s1_p0",
+   "series": "LPS",
+   "row": 0,
+   "column": "lps",
+   "value": 1.85,
+   "recovered": 1.85,
+   "status": "match"
+  },
+  {
+   "mark_id": "m1_s1_p1",
+   "series": "LPS",
+   "row": 1,
+   "column": "lps",
+   "value": 1.1,
+   "recovered": 1.1,
+   "status": "match"
+  },
+  {
+   "mark_id": "m1_s1_p2",
+   "series": "LPS",
+   "row": 2,
+   "column": "lps",
+   "value": 0.44,
+   "recovered": 0.44,
+   "status": "match"
+  }
+ ],
+ "export_checks": {
+  "overall": "pass",
+  "dpi": 600,
+  "formats": [
+   "svg",
+   "pdf",
+   "png",
+   "tiff"
+  ],
+  "items": [
+   {
+    "check": "marks.roundtrip",
+    "status": "pass",
+    "detail": "6/6 marks re-read from SVG within 0.2% of the source value (max rel err 0.00e+00)",
+    "severity": "fail"
+   },
+   {
+    "check": "legend.series_alignment",
+    "status": "pass",
+    "detail": "panel -: plotted series ['Control', 'LPS'] vs legend entries ['Control', 'LPS']",
+    "severity": "fail"
+   },
+   {
+    "check": "axis.unit_in_label",
+    "status": "pass",
+    "detail": "panel -: unit 'a.u.' present in axis label 'Relative expression (a.u.)'",
+    "severity": "fail"
+   },
+   {
+    "check": "axis.range_covers_data",
+    "status": "pass",
+    "detail": "panel -: data 0.31..1.85, axis 0..2.069",
+    "severity": "warn"
+   },
+   {
+    "check": "errorbars.semantics",
+    "status": "pass",
+    "detail": "6 error bars, semantics='sd'",
+    "severity": "fail"
+   },
+   {
+    "check": "errorbars.sample_size",
+    "status": "pass",
+    "detail": "n declared: 3",
+    "severity": "warn"
+   },
+   {
+    "check": "data.missing_values",
+    "status": "pass",
+    "detail": "no empty cells in source table",
+    "severity": "fail"
+   },
+   {
+    "check": "label.entity_in_materials",
+    "status": "pass",
+    "detail": "3 category labels found in materials",
+    "severity": "fail"
+   },
+   {
+    "check": "annotations.tick_overlap",
+    "status": "pass",
+    "detail": "axis 1: 0 overlapping x tick label pair(s)",
+    "severity": "warn"
+   },
+   {
+    "check": "svg.text_is_text",
+    "status": "pass",
+    "detail": "12 <text> elements (axis/legend labels stay editable)",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.mark_ids",
+    "status": "pass",
+    "detail": "6 mark groups with stable ids for 6 marks",
+    "severity": "warn"
+   },
+   {
+    "check": "svg.no_outlined_text",
+    "status": "pass",
+    "detail": "no glyph outlines embedded",
+    "severity": "fail"
+   },
+   {
+    "check": "pdf.text_recoverable",
+    "status": "pass",
+    "detail": "12/12 labels readable from PDF; missing=[]",
+    "severity": "fail"
+   },
+   {
+    "check": "pdf.fonts_embedded",
+    "status": "pass",
+    "detail": "1 font(s), unembedded=0",
+    "severity": "fail"
+   },
+   {
+    "check": "png.dpi",
+    "status": "pass",
+    "detail": "600 dpi (target 600)",
+    "severity": "fail"
+   },
+   {
+    "check": "png.mode",
+    "status": "pass",
+    "detail": "mode=RGB",
+    "severity": "warn"
+   },
+   {
+    "check": "png.pixels",
+    "status": "pass",
+    "detail": "2102x1464 px, expected ~2102x1465",
+    "severity": "warn"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "path": "case.json",
+   "kind": "json"
+  },
+  {
+   "path": "data.csv",
+   "kind": "csv"
+  },
+  {
+   "path": "spec.json",
+   "kind": "json"
+  },
+  {
+   "path": "materials/source.md",
+   "kind": "md"
+  }
+ ],
+ "uncertainty": [],
+ "change_log": [
+  {
+   "revision": 1,
+   "action": "created",
+   "detail": "rendered from spec.json",
+   "data_sha256": "0d26e42b540fbfd3a63ca898d28e8e7e575ebe35fea18e3927ecfcaad4833e8f"
+  }
+ ],
+ "limits": [],
+ "constraints": {
+  "width_mm": 89.0,
+  "formats": [
+   "pdf",
+   "svg"
+  ]
+ },
+ "generated_by": {
+  "tool": "source-value-chart",
+  "version": "1.0.0",
+  "python": "3.12.4",
+  "matplotlib": "3.10.9"
+ },
+ "editable_source": "figures/fig1.svg",
+ "vector_export": {
+  "overall": "pass",
+  "dpi": 600,
+  "formats": [
+   "svg",
+   "pdf",
+   "png",
+   "tiff"
+  ],
+  "items": [
+   {
+    "check": "marks.roundtrip",
+    "status": "pass",
+    "detail": "6/6 marks re-read from SVG within 0.2% of the source value (max rel err 0.00e+00)",
+    "severity": "fail"
+   },
+   {
+    "check": "legend.series_alignment",
+    "status": "pass",
+    "detail": "panel -: plotted series ['Control', 'LPS'] vs legend entries ['Control', 'LPS']",
+    "severity": "fail"
+   },
+   {
+    "check": "axis.unit_in_label",
+    "status": "pass",
+    "detail": "panel -: unit 'a.u.' present in axis label 'Relative expression (a.u.)'",
+    "severity": "fail"
+   },
+   {
+    "check": "axis.range_covers_data",
+    "status": "pass",
+    "detail": "panel -: data 0.31..1.85, axis 0..2.069",
+    "severity": "warn"
+   },
+   {
+    "check": "errorbars.semantics",
+    "status": "pass",
+    "detail": "6 error bars, semantics='sd'",
+    "severity": "fail"
+   },
+   {
+    "check": "errorbars.sample_size",
+    "status": "pass",
+    "detail": "n declared: 3",
+    "severity": "warn"
+   },
+   {
+    "check": "data.missing_values",
+    "status": "pass",
+    "detail": "no empty cells in source table",
+    "severity": "fail"
+   },
+   {
+    "check": "label.entity_in_materials",
+    "status": "pass",
+    "detail": "3 category labels found in materials",
+    "severity": "fail"
+   },
+   {
+    "check": "annotations.tick_overlap",
+    "status": "pass",
+    "detail": "axis 1: 0 overlapping x tick label pair(s)",
+    "severity": "warn"
+   },
+   {
+    "check": "svg.text_is_text",
+    "status": "pass",
+    "detail": "12 <text> elements (axis/legend labels stay editable)",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.mark_ids",
+    "status": "pass",
+    "detail": "6 mark groups with stable ids for 6 marks",
+    "severity": "warn"
+   },
+   {
+    "check": "svg.no_outlined_text",
+    "status": "pass",
+    "detail": "no glyph outlines embedded",
+    "severity": "fail"
+   },
+   {
+    "check": "pdf.text_recoverable",
+    "status": "pass",
+    "detail": "12/12 labels readable from PDF; missing=[]",
+    "severity": "fail"
+   },
+   {
+    "check": "pdf.fonts_embedded",
+    "status": "pass",
+    "detail": "1 font(s), unembedded=0",
+    "severity": "fail"
+   },
+   {
+    "check": "png.dpi",
+    "status": "pass",
+    "detail": "600 dpi (target 600)",
+    "severity": "fail"
+   },
+   {
+    "check": "png.mode",
+    "status": "pass",
+    "detail": "mode=RGB",
+    "severity": "warn"
+   },
+   {
+    "check": "png.pixels",
+    "status": "pass",
+    "detail": "2102x1464 px, expected ~2102x1465",
+    "severity": "warn"
+   }
+  ]
+ },
+ "output_contract_raw": {
+  "editable_source": "path to layered SVG",
+  "vector_export": "path to PDF",
+  "mark_table": "table mapping each mark to its source cell",
+  "export_checks": "object"
+ }
+}
