@@ -1,0 +1,107 @@
+{
+ "overall": "warn",
+ "items": [
+  {
+   "check": "tpl.parts_inherited",
+   "status": "pass",
+   "detail": "9 template parts (theme, master, layouts, sldSz) byte-identical",
+   "severity": "fail"
+  },
+  {
+   "check": "tpl.size_match",
+   "status": "pass",
+   "detail": "画布保持模板的 25.40×19.05 cm",
+   "severity": "fail"
+  },
+  {
+   "check": "tpl.layout_targets",
+   "status": "pass",
+   "detail": "全部 9 页都指向模板自带版式",
+   "severity": "fail"
+  },
+  {
+   "check": "tpl.placeholder_wired",
+   "status": "pass",
+   "detail": "正文写入版式声明的占位符",
+   "severity": "fail"
+  },
+  {
+   "check": "tpl.placeholder_fallback",
+   "status": "pass",
+   "detail": "所有页都有可用占位符",
+   "severity": "warn"
+  },
+  {
+   "check": "tpl.theme_fonts",
+   "status": "pass",
+   "detail": "主题字体继承模板：Times New Roman / SimHei",
+   "severity": "fail"
+  },
+  {
+   "check": "fmt.text_fits",
+   "status": "pass",
+   "detail": "正文与标题都在版心内",
+   "severity": "warn"
+  },
+  {
+   "check": "fmt.font_ladder",
+   "status": "pass",
+   "detail": "字号阶梯 28/20/18/12/10 pt（标题/主张/正文/图注/页脚）",
+   "severity": "warn"
+  },
+  {
+   "check": "fmt.batch_consistency",
+   "status": "pass",
+   "detail": "8 张内容页的标题框与页脚框逐页同位，封面另用封面版式",
+   "severity": "fail"
+  },
+  {
+   "check": "fmt.image_aspect",
+   "status": "pass",
+   "detail": "插图按容器最紧边等比缩放，未拉伸",
+   "severity": "fail"
+  },
+  {
+   "check": "fmt.image_resolution",
+   "status": "pass",
+   "detail": "嵌入图分辨率足够投影",
+   "severity": "warn"
+  },
+  {
+   "check": "exp.pages_match",
+   "status": "pass",
+   "detail": "导出 PDF 9 页 / deck 9 页",
+   "severity": "fail"
+  },
+  {
+   "check": "exp.fonts_reported",
+   "status": "warn",
+   "detail": "导出件实际字体：['BAAAAA+NotoSansCJKsc-Bold', 'CAAAAA+LiberationSans-Bold', 'DAAAAA+NotoSansCJKsc-Regular', 'EAAAAA+ArialMT']；模板字体 Times New Roman 在本机被替换，需要在装有该字体的机器上复核",
+   "severity": "warn"
+  },
+  {
+   "check": "exp.text_recoverable",
+   "status": "pass",
+   "detail": "9/9 页标题可从导出件回读",
+   "severity": "warn"
+  },
+  {
+   "check": "deck.notes_add_value",
+   "status": "pass",
+   "detail": "notes add talk-track rather than repeating the bullets",
+   "severity": "warn"
+  },
+  {
+   "check": "deck.source_locator",
+   "status": "pass",
+   "detail": "every content slide carries a source locator",
+   "severity": "fail"
+  },
+  {
+   "check": "deck.numbers_traceable",
+   "status": "pass",
+   "detail": "every number on the slides appears in the source material",
+   "severity": "fail"
+  }
+ ]
+}

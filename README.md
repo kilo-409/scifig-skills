@@ -10,6 +10,7 @@
 | [`mechanism/`](mechanism/) | `biological-mechanism-pathway` | 从论文材料画生物机制图、通路图：基因/蛋白命名规范、相互作用语义、跨膜与区室位置、编码图例 |
 | [`apparatus/`](apparatus/) | `apparatus-technical-route` | 实验装置图与技术路线图：部件端口、按介质区分的管路、步骤编号、阶段目标/输入/产出/依赖 |
 | [`ga/`](ga/) | `graphical-abstract` | 单页图形摘要：期刊预设画布、一句话结论、3–5 面板、字数与字号护栏、缺字预检、字节级可复现 |
+| [`template/`](template/) | `academic-template-conform` | 模板套用：读外部母版/版式/占位符并按字节继承，占位符真实接线、版心与字号阶梯、图片等比、导出字体如实上报 |
 | [`brief/`](brief/) | `academic-talk-planning` | 汇报内容组织：可检验目标、听众先验、叙事阶段、证据强度与原文措辞比对、时间预算、问答库与备用页，输出 deck + 讲稿问答单 |
 | [`deck-edit/`](deck-edit/) | `academic-deck-edit` | 学术 PPT 生成与编辑：读起始 pptx、按 op 改写、revision 快照与回退、母版哈希不动、术语与图号护栏 |
 | [`ppt/`](ppt/) | `paper-to-academic-deck` | 论文转学术 PPT：零依赖 OOXML 写 pptx（母版/版式/备注），每页主张+来源+讲稿，LibreOffice 渲染验证 |
