@@ -1,0 +1,25 @@
+{
+ "case_id": "example-ga",
+ "figure_id": "fig1",
+ "kind": "graphical_abstract",
+ "preset": "elsevier",
+ "canvas": {"width_mm": 130, "height_mm": 50, "margin_mm": 3.5},
+ "title": "单原子 Cu–N₄ 位点驱动可见光降解抗生素",
+ "message": "Cu–N₄ 位点把光生电子定向传给 O₂，60 min 降解 98% 四环素",
+ "panels": [
+  {"id": "P1", "icon": "molecule", "label": "四环素污染水体", "color": "#0072B2",
+   "evidence": {"source": "ga.md", "locator": "p1", "quote": "水体中抗生素残留难降解的问题"}},
+  {"id": "P2", "icon": "device", "label": "Cu–N₄ / g-C₃N₄ 单原子催化剂", "color": "#E69F00",
+   "evidence": {"source": "ga.md", "locator": "p1", "quote": "单原子铜-氮化碳催化剂"}},
+  {"id": "P3", "icon": "chart", "label": "60 min 降解 98%", "color": "#009E73",
+   "evidence": {"source": "ga.md", "locator": "p1", "quote": "60 分钟内降解 98% 的四环素"}},
+  {"id": "P4", "icon": "light", "label": "O₂⁻ 主导，5 次循环保持 92%", "color": "#D55E00",
+   "evidence": {"source": "ga.md", "locator": "p1", "quote": "连续五次循环后活性保持 92%"}}
+ ],
+ "legend": [
+  {"color": "#009E73", "label": "降解性能", "meaning": "核心结果指标"},
+  {"color": "#D55E00", "label": "稳定性", "meaning": "循环实验"}
+ ],
+ "footnote": "可见光 (λ > 420 nm)，催化剂 0.5 g/L，四环素 20 mg/L。示例数据仅用于接口演示。",
+ "style": {"title_pt": 8.4, "message_pt": 7.2, "label_pt": 7.0, "note_pt": 5.6}
+}

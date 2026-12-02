@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="130.000mm" height="50.000mm" viewBox="0 0 368.504 141.732">
+<title>单原子 Cu–N4 位点驱动可见光降解抗生素</title>
+<desc></desc>
+<metadata><scifig:provenance xmlns:scifig="https://scifig.local/ns">{
+ &quot;fonts&quot;: {
+  &quot;cjk&quot;: &quot;Noto Sans CJK SC&quot;,
+  &quot;latin&quot;: &quot;NotoSans-Regular&quot;
+ },
+ &quot;font_cjk&quot;: &quot;Noto Sans CJK SC&quot;,
+ &quot;font_latin&quot;: &quot;NotoSans-Regular&quot;,
+ &quot;style&quot;: &quot;graphical_abstract&quot;,
+ &quot;preset&quot;: &quot;elsevier&quot;,
+ &quot;glyph_substitutions&quot;: {
+  &quot;title&quot;: [
+   &quot;₄&quot;
+  ],
+  &quot;message&quot;: [
+   &quot;₂&quot;,
+   &quot;₄&quot;
+  ],
+  &quot;panels&quot;: {
+   &quot;P2&quot;: [
+    &quot;₃&quot;,
+    &quot;₄&quot;
+   ],
+   &quot;P4&quot;: [
+    &quot;⁻&quot;,
+    &quot;₂&quot;
+   ]
+  },
+  &quot;footnote&quot;: []
+ }
+}</scifig:provenance></metadata>
+<rect id="canvas-bg" x="0" y="0" width="368.504" height="141.732" fill="#FFFFFF"/>
+<g id="layer-containers" inkscape:groupmode="layer" inkscape:label="containers" class="layer-containers">
+<g id="grp-panel1" class="grp">
+<rect id="panel-1" x="9.921" y="41.036" width="73.346" height="66.920" rx="4.535" fill="#FFFFFF" fill-opacity="1" stroke="#C8CFD6" stroke-width="0.600" data-role="panel" data-ref="P1" data-evidence="水体中抗生素残留难降解的问题"/>
+</g>
+<g id="grp-panel2" class="grp">
+<rect id="panel-2" x="101.693" y="41.036" width="73.346" height="66.920" rx="4.535" fill="#FFFFFF" fill-opacity="1" stroke="#C8CFD6" stroke-width="0.600" data-role="panel" data-ref="P2" data-evidence="单原子铜-氮化碳催化剂"/>
+</g>
+<g id="grp-panel3" class="grp">
+<rect id="panel-3" x="193.465" y="41.036" width="73.346" height="66.920" rx="4.535" fill="#FFFFFF" fill-opacity="1" stroke="#C8CFD6" stroke-width="0.600" data-role="panel" data-ref="P3" data-evidence="60 分钟内降解 98% 的四环素"/>
+</g>
+<g id="grp-panel4" class="grp">
+<rect id="panel-4" x="285.236" y="41.036" width="73.346" height="66.920" rx="4.535" fill="#FFFFFF" fill-opacity="1" stroke="#C8CFD6" stroke-width="0.600" data-role="panel" data-ref="P4" data-evidence="连续五次循环后活性保持 92%"/>
+</g>
+</g>
+<g id="layer-nodes" inkscape:groupmode="layer" inkscape:label="nodes" class="layer-nodes">
+<g id="grp-panel1" class="grp">
+<ellipse id="icon-1--0.55" cx="38.497" cy="70.909" rx="5.006" ry="5.006" fill="#FFFFFF" stroke="#0072B2" stroke-width="0.800" data-role="ellipse"/>
+<ellipse id="icon-1-0.0" cx="46.594" cy="63.990" rx="5.006" ry="5.006" fill="#FFFFFF" stroke="#0072B2" stroke-width="0.800" data-role="ellipse"/>
+<ellipse id="icon-1-0.55" cx="54.692" cy="70.909" rx="5.006" ry="5.006" fill="#FFFFFF" stroke="#0072B2" stroke-width="0.800" data-role="ellipse"/>
+</g>
+<g id="grp-panel2" class="grp">
+<rect id="icon-2-body" x="123.644" y="60.015" width="29.445" height="18.256" rx="2.268" fill="#FFFFFF" fill-opacity="1" stroke="#E69F00" stroke-width="0.900" data-role="rect"/>
+<path id="icon-2-pins" d="M 45.96 27.61 L 45.96 29.59 M 51.67 27.61 L 51.67 29.59" fill="none" stroke="#E69F00" stroke-width="0.800" stroke-linejoin="round" stroke-linecap="butt" data-role="path"/>
+</g>
+<g id="grp-panel3" class="grp">
+<rect id="icon-3-bar0" x="218.360" y="72.676" width="6.183" height="5.300" rx="0.000" fill="#009E73" fill-opacity="1" stroke="#009E73" stroke-width="0.200" data-role="rect"/>
+<rect id="icon-3-bar1" x="227.488" y="68.554" width="6.183" height="9.422" rx="0.000" fill="#009E73" fill-opacity="1" stroke="#009E73" stroke-width="0.200" data-role="rect"/>
+<rect id="icon-3-bar2" x="236.616" y="65.020" width="6.183" height="12.956" rx="0.000" fill="#009E73" fill-opacity="1" stroke="#009E73" stroke-width="0.200" data-role="rect"/>
+<path id="icon-3-trend" d="M 76.77 21.54 L 85.60 20.50" fill="none" stroke="#009E73" stroke-width="0.800" stroke-linejoin="round" stroke-linecap="butt" data-role="path"/>
+</g>
+<g id="grp-panel4" class="grp">
+<path id="icon-4-beam" d="M 108.37 24.39 L 117.20 21.80" fill="none" stroke="#D55E00" stroke-width="1.400" stroke-linejoin="round" stroke-linecap="butt" data-role="path"/>
+<ellipse id="icon-4-spot" cx="332.951" cy="61.045" rx="4.417" ry="4.417" fill="#D55E00" stroke="#D55E00" stroke-width="0.200" data-role="ellipse"/>
+</g>
+</g>
+<g id="layer-edges" inkscape:groupmode="layer" inkscape:label="edges" class="layer-edges">
+<path id="ga-flow-1" d="M 31.23 22.79 L 33.23 24.39 L 31.23 25.99" fill="none" stroke="#5A6472" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="butt" data-role="panel-flow"/>
+<path id="ga-flow-2" d="M 63.60 22.79 L 65.60 24.39 L 63.60 25.99" fill="none" stroke="#5A6472" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="butt" data-role="panel-flow"/>
+<path id="ga-flow-3" d="M 95.97 22.79 L 97.97 24.39 L 95.97 25.99" fill="none" stroke="#5A6472" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="butt" data-role="panel-flow"/>
+</g>
+<g id="layer-labels" inkscape:groupmode="layer" inkscape:label="labels" class="layer-labels">
+<text id="ga-title" x="9.921" y="17.521" font-family="Noto Sans CJK SC" font-size="9.50" font-weight="bold" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="title"><tspan x="9.921">单原子 Cu–N4 位点驱动可见光降解抗生素</tspan></text>
+<text id="ga-message" x="9.921" y="29.922" font-family="Noto Sans CJK SC" font-size="7.20" fill="#4D4D4D" text-anchor="start" xml:space="preserve" data-role="take-home message"><tspan x="9.921">Cu–N4 位点把光生电子定向传给 O2，60 min 降解 98% 四环素</tspan></text>
+<g id="grp-panel1" class="grp">
+<ellipse id="panel-num-1" cx="20.693" cy="51.808" rx="6.803" ry="6.803" fill="#0072B2" stroke="#0072B2" stroke-width="0.300" data-role="panel-number"/>
+<text id="panel-numtext-1" x="12.472" y="48.191" font-family="NotoSans-Regular" font-size="5.40" fill="#FFFFFF" text-anchor="start" xml:space="preserve" data-role="panel-number-text"><tspan x="12.472">1</tspan></text>
+<text id="panel-label-1" x="46.594" y="94.819" font-family="Noto Sans CJK SC" font-size="7.00" font-weight="bold" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="panel-label"><tspan x="46.594">四环素污染水体</tspan></text>
+</g>
+<g id="grp-panel2" class="grp">
+<ellipse id="panel-num-2" cx="112.465" cy="51.808" rx="6.803" ry="6.803" fill="#E69F00" stroke="#E69F00" stroke-width="0.300" data-role="panel-number"/>
+<text id="panel-numtext-2" x="104.244" y="48.191" font-family="NotoSans-Regular" font-size="5.40" fill="#FFFFFF" text-anchor="start" xml:space="preserve" data-role="panel-number-text"><tspan x="104.244">2</tspan></text>
+<text id="panel-label-2" x="138.366" y="94.819" font-family="Noto Sans CJK SC" font-size="7.00" font-weight="bold" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="panel-label"><tspan x="138.366">Cu–N4 / g-C3N4 单</tspan><tspan x="138.366" dy="9.240">原子催化剂</tspan></text>
+</g>
+<g id="grp-panel3" class="grp">
+<ellipse id="panel-num-3" cx="204.236" cy="51.808" rx="6.803" ry="6.803" fill="#009E73" stroke="#009E73" stroke-width="0.300" data-role="panel-number"/>
+<text id="panel-numtext-3" x="196.016" y="48.191" font-family="NotoSans-Regular" font-size="5.40" fill="#FFFFFF" text-anchor="start" xml:space="preserve" data-role="panel-number-text"><tspan x="196.016">3</tspan></text>
+<text id="panel-label-3" x="230.138" y="94.819" font-family="Noto Sans CJK SC" font-size="7.00" font-weight="bold" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="panel-label"><tspan x="230.138">60 min 降解 98%</tspan></text>
+</g>
+<g id="grp-panel4" class="grp">
+<ellipse id="panel-num-4" cx="296.008" cy="51.808" rx="6.803" ry="6.803" fill="#D55E00" stroke="#D55E00" stroke-width="0.300" data-role="panel-number"/>
+<text id="panel-numtext-4" x="287.787" y="48.191" font-family="NotoSans-Regular" font-size="5.40" fill="#FFFFFF" text-anchor="start" xml:space="preserve" data-role="panel-number-text"><tspan x="287.787">4</tspan></text>
+<text id="panel-label-4" x="321.909" y="94.819" font-family="Noto Sans CJK SC" font-size="7.00" font-weight="bold" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="panel-label"><tspan x="321.909">O2- 主导，5 次循环</tspan><tspan x="321.909" dy="9.240">保持 92%</tspan></text>
+</g>
+<rect id="ga-legend-chip-1" x="9.921" y="112.492" width="7.370" height="7.370" rx="1.134" fill="#009E73" fill-opacity="1" stroke="#009E73" stroke-width="0.250" data-role="legend-chip"/>
+<text id="ga-legend-1" x="19.559" y="115.838" font-family="Noto Sans CJK SC" font-size="5.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry"><tspan x="19.559">降解性能</tspan></text>
+<rect id="ga-legend-chip-2" x="53.787" y="112.492" width="7.370" height="7.370" rx="1.134" fill="#D55E00" fill-opacity="1" stroke="#D55E00" stroke-width="0.250" data-role="legend-chip"/>
+<text id="ga-legend-2" x="63.425" y="115.838" font-family="Noto Sans CJK SC" font-size="5.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry"><tspan x="63.425">稳定性</tspan></text>
+<text id="ga-note" x="9.921" y="126.631" font-family="Noto Sans CJK SC" font-size="5.60" fill="#5A6472" text-anchor="start" xml:space="preserve" data-role="footnote"><tspan x="9.921">可见光 (λ &gt; 420 nm)，催化剂 0.5 g/L，四环素 20 mg/L。示例数据仅用于接口演示。</tspan></text>
+</g>
+</svg>

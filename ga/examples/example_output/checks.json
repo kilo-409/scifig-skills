@@ -1,0 +1,165 @@
+{
+ "overall": "pass",
+ "dpi": 600,
+ "formats": [
+  "svg",
+  "pdf",
+  "png"
+ ],
+ "items": [
+  {
+   "check": "style.min_font",
+   "status": "pass",
+   "detail": "body font 7.2 pt (journal floor 6 pt)",
+   "severity": "fail"
+  },
+  {
+   "check": "style.min_stroke",
+   "status": "pass",
+   "detail": "relation stroke 0.85 pt",
+   "severity": "fail"
+  },
+  {
+   "check": "ga.canvas_matches_preset",
+   "status": "pass",
+   "detail": "elsevier: 130.0×50.0 mm matches 130×50 mm",
+   "severity": "fail"
+  },
+  {
+   "check": "ga.panel_count",
+   "status": "pass",
+   "detail": "4 panels (3-5 keeps the storyline readable)",
+   "severity": "warn"
+  },
+  {
+   "check": "ga.panel_labelled",
+   "status": "pass",
+   "detail": "every panel carries a one-line label",
+   "severity": "fail"
+  },
+  {
+   "check": "ga.take_home_message",
+   "status": "pass",
+   "detail": "one-sentence take-home message present",
+   "severity": "warn"
+  },
+  {
+   "check": "ga.text_budget",
+   "status": "pass",
+   "detail": "88 words/characters against a 100 budget",
+   "severity": "warn"
+  },
+  {
+   "check": "ga.font_legible",
+   "status": "pass",
+   "detail": "smallest substantive text 7.0 pt (floor 6.0 pt at printed size)",
+   "severity": "fail"
+  },
+  {
+   "check": "ga.encoding_legend",
+   "status": "pass",
+   "detail": "2 legend entries; panel accent colours are categorical identity colours, not data encodings"
+  },
+  {
+   "check": "ga.glyphs_available",
+   "status": "pass",
+   "detail": "all 81 characters covered by the embedded fonts",
+   "severity": "fail"
+  },
+  {
+   "check": "ga.scripts_flattened",
+   "status": "pass",
+   "detail": "sub/superscripts flattened to ASCII before rendering: ['⁻', '₂', '₃', '₄'] (keeps them legible in every viewer)"
+  },
+  {
+   "check": "ga.deterministic",
+   "status": "pass",
+   "detail": "two renders of the same spec are byte-identical",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.text_is_text",
+   "status": "pass",
+   "detail": "13 <text> elements, 0 empty; text left selectable",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.font_declared",
+   "status": "pass",
+   "detail": "font-family declared: ['Noto Sans CJK SC', 'NotoSans-Regular']",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.panel_ids",
+   "status": "pass",
+   "detail": "panel groups with stable ids: 4/4",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.element_ids",
+   "status": "pass",
+   "detail": "missing element ids: nodes=[] edges=[]",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.layers",
+   "status": "pass",
+   "detail": "layer groups: ['layer-containers', 'layer-nodes', 'layer-edges', 'layer-labels']",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.physical_size",
+   "status": "pass",
+   "detail": "130.0 x 50.0 mm (canvas 130.0 x 50.0)",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.no_outlined_text",
+   "status": "pass",
+   "detail": "no <font>/glyph definitions embedded",
+   "severity": "fail"
+  },
+  {
+   "check": "layout.no_overlap",
+   "status": "pass",
+   "detail": "no entity box overlaps",
+   "severity": "fail"
+  },
+  {
+   "check": "pdf.selectable_text",
+   "status": "pass",
+   "detail": "5/5 labels recoverable from PDF text layer; missing=[]",
+   "severity": "fail"
+  },
+  {
+   "check": "pdf.fonts_embedded",
+   "status": "pass",
+   "detail": "2 fonts, embedded=True; names/types=['yes']",
+   "severity": "fail"
+  },
+  {
+   "check": "pdf.page_size",
+   "status": "pass",
+   "detail": "130.0 x 50.0 mm (expected 130.0 x 50.0)",
+   "severity": "fail"
+  },
+  {
+   "check": "png.dpi",
+   "status": "pass",
+   "detail": "600 dpi (target 600)",
+   "severity": "fail"
+  },
+  {
+   "check": "png.mode",
+   "status": "pass",
+   "detail": "mode=RGB",
+   "severity": "fail"
+  },
+  {
+   "check": "png.pixels",
+   "status": "pass",
+   "detail": "3070x1181 px (expected ~3071x1181 at 600 dpi)",
+   "severity": "fail"
+  }
+ ]
+}

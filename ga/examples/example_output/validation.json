@@ -1,0 +1,51 @@
+{
+ "errors": [],
+ "warnings": [],
+ "evidence": [
+  {
+   "element": "entity:P1",
+   "label": "四环素污染水体",
+   "source": "ga.md",
+   "locator": "p1",
+   "quote": "水体中抗生素残留难降解的问题",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:P2",
+   "label": "Cu–N₄ / g-C₃N₄ 单原子催化剂",
+   "source": "ga.md",
+   "locator": "p1",
+   "quote": "单原子铜-氮化碳催化剂",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:P3",
+   "label": "60 min 降解 98%",
+   "source": "ga.md",
+   "locator": "p1",
+   "quote": "60 分钟内降解 98% 的四环素",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:P4",
+   "label": "O₂⁻ 主导，5 次循环保持 92%",
+   "source": "ga.md",
+   "locator": "p1",
+   "quote": "连续五次循环后活性保持 92%",
+   "status": "verified",
+   "detail": ""
+  }
+ ],
+ "numbers": [],
+ "stats": {
+  "entities": 4,
+  "relations": 0,
+  "groups": 0,
+  "relation_types": [],
+  "verified_evidence": 4,
+  "evidence_rows": 4
+ }
+}
