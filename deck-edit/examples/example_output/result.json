@@ -1,0 +1,192 @@
+{
+ "case_id": "example-deck",
+ "status": "success",
+ "revision": 1,
+ "artifacts": {
+  "pptx": "/tmp/e1/ed2/deck.pptx",
+  "preview_pdf": "/tmp/e1/ed2/preview/deck.pdf",
+  "preview_png": "/tmp/e1/ed2/preview/slide-1.png"
+ },
+ "primary_result": {
+  "slides": 8,
+  "revision": 1,
+  "edits": 1,
+  "overall_checks": "warn"
+ },
+ "export_checks": {
+  "overall": "warn",
+  "items": [
+   {
+    "check": "deck.slide_count",
+    "status": "pass",
+    "detail": "8 slides against a target of 8",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.one_claim_per_slide",
+    "status": "pass",
+    "detail": "every content slide states one claim in its subtitle",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.notes_present",
+    "status": "warn",
+    "detail": "slide(s) [1, 7, 8] have notes shorter than 40 Chinese characters",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.notes_add_value",
+    "status": "pass",
+    "detail": "notes add talk-track rather than repeating the bullets",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.source_locator",
+    "status": "pass",
+    "detail": "every content slide carries a source locator",
+    "severity": "fail"
+   },
+   {
+    "check": "deck.numbers_traceable",
+    "status": "pass",
+    "detail": "every number on the slides appears in the source material",
+    "severity": "fail"
+   },
+   {
+    "check": "deck.figures_resolve",
+    "status": "pass",
+    "detail": "every referenced figure file exists",
+    "severity": "fail"
+   },
+   {
+    "check": "deck.text_fits",
+    "status": "pass",
+    "detail": "body text fits its box at the declared size",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.font_floor",
+    "status": "pass",
+    "detail": "body text ≥ 18 pt",
+    "severity": "warn"
+   },
+   {
+    "check": "pptx.package_parts",
+    "status": "pass",
+    "detail": "48 parts incl. master/layout/theme",
+    "severity": "fail"
+   },
+   {
+    "check": "pptx.slides_match_spec",
+    "status": "pass",
+    "detail": "8 slide parts for 8 spec slides",
+    "severity": "fail"
+   },
+   {
+    "check": "pptx.notes_parts",
+    "status": "pass",
+    "detail": "8 notes parts",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.opens_and_renders",
+    "status": "pass",
+    "detail": "LibreOffice rendered 8 page(s) from the .pptx",
+    "severity": "fail"
+   },
+   {
+    "check": "deck.text_recoverable",
+    "status": "pass",
+    "detail": "8/8 slide titles readable from the rendered PDF",
+    "severity": "warn"
+   },
+   {
+    "check": "edit.template_preserved",
+    "status": "pass",
+    "detail": "theme, master and layouts unchanged across edits",
+    "severity": "fail"
+   },
+   {
+    "check": "edit.log_present",
+    "status": "pass",
+    "detail": "1 revision(s) recorded with before/after text",
+    "severity": "warn"
+   },
+   {
+    "check": "edit.no_noop_op",
+    "status": "pass",
+    "detail": "every op changed at least one slide",
+    "severity": "warn"
+   },
+   {
+    "check": "edit.terminology_kept",
+    "status": "warn",
+    "detail": "term(s) dropped or renamed during editing: ['Cu–N4']",
+    "severity": "warn"
+   },
+   {
+    "check": "edit.figure_numbering",
+    "status": "pass",
+    "detail": "figure numbers increase across slides: [2]",
+    "severity": "fail"
+   },
+   {
+    "check": "edit.notes_follow_text",
+    "status": "pass",
+    "detail": "edited slides kept speaker notes",
+    "severity": "warn"
+   }
+  ]
+ },
+ "change_log": [
+  {
+   "revision": 1,
+   "op": "replace",
+   "slides": [
+    1,
+    3,
+    8
+   ],
+   "note": "replace:text=Cu–N4=>CuN4"
+  }
+ ],
+ "sources": [
+  {
+   "slide": 1,
+   "source": ""
+  },
+  {
+   "slide": 2,
+   "source": "p1 第 1 段"
+  },
+  {
+   "slide": 3,
+   "source": "p1 第 2–3 段"
+  },
+  {
+   "slide": 4,
+   "source": "p1 第 4 段；图 2"
+  },
+  {
+   "slide": 5,
+   "source": "p1 第 5 段"
+  },
+  {
+   "slide": 6,
+   "source": "p1 第 6 段"
+  },
+  {
+   "slide": 7,
+   "source": "材料未覆盖，属于自述限制"
+  },
+  {
+   "slide": 8,
+   "source": "p1 全文"
+  }
+ ],
+ "uncertainty": [
+  "slide(s) [1, 7, 8] have notes shorter than 40 Chinese characters",
+  "term(s) dropped or renamed during editing: ['Cu–N4']"
+ ],
+ "limits": []
+}
