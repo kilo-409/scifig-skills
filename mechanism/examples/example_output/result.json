@@ -1,0 +1,550 @@
+{
+ "case_id": "example-tnfa-nfkb",
+ "status": "success",
+ "figure_kind": "relationship_schematic",
+ "primary_result": {
+  "artifacts": {
+   "svg": "figures/fig1.svg",
+   "pdf": "figures/fig1.pdf",
+   "png": "figures/fig1.png"
+  },
+  "canvas_mm": [
+   180.0,
+   211.5
+  ],
+  "entities": 11,
+  "relations": 12,
+  "groups": 4,
+  "validation": {
+   "entities": 11,
+   "relations": 12,
+   "groups": 4,
+   "relation_types": [
+    "activate",
+    "bind",
+    "degrade",
+    "inhibit",
+    "phosphorylate",
+    "recruit",
+    "transcribe",
+    "translate",
+    "ubiquitinate"
+   ],
+   "verified_evidence": 23,
+   "evidence_rows": 23
+  }
+ },
+ "evidence": [
+  {
+   "element": "entity:E1",
+   "label": "TNF",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "TNF 以三聚体形式存在于细胞外空间",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E2",
+   "label": "TNFR1",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "结合并激活细胞膜上的受体 TNFR1",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E3",
+   "label": "TRADD",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "TNFR1 招募接头蛋白 TRADD",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E4",
+   "label": "TRAF2",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "TRADD 进一步募集 TRAF2 与 RIP1",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E5",
+   "label": "RIP1",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "TRADD 进一步募集 TRAF2 与 RIP1",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E6",
+   "label": "IKK complex",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "泛素化的 RIP1 招募并激活 IKK 复合物",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E7",
+   "label": "IκBα",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "IKK 复合物磷酸化 IκBα 的第 32 与 36 位丝氨酸",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E8",
+   "label": "NF-κB",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "静息状态下 IκBα 结合 NF-κB 并抑制其核转位",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E9",
+   "label": "Proteasome",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "磷酸化的 IκBα 随后经蛋白酶体降解",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E10",
+   "label": "IL6",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "NF-κB 转录激活 IL6 与 TNF 基因",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:E11",
+   "label": "TNF",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "NF-κB 转录激活 IL6 与 TNF 基因",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R1",
+   "label": "E1->E2",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "TNF 结合并激活细胞膜上的受体 TNFR1",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R2",
+   "label": "E2->E3",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "TNFR1 招募接头蛋白 TRADD",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R3",
+   "label": "E3->E4",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "TRADD 进一步募集 TRAF2 与 RIP1",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R4",
+   "label": "E3->E5",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "TRADD 进一步募集 TRAF2 与 RIP1",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R5",
+   "label": "E4->E5",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "TRAF2 作为 E3 连接酶对 RIP1 进行 K63 泛素化",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R6",
+   "label": "E5->E6",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "泛素化的 RIP1 招募并激活 IKK 复合物",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R7",
+   "label": "E6->E7",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "IKK 复合物磷酸化 IκBα 的第 32 与 36 位丝氨酸",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R8",
+   "label": "E7->E8",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "静息状态下 IκBα 结合 NF-κB 并抑制其核转位",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R9",
+   "label": "E7->E9",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "磷酸化的 IκBα 随后经蛋白酶体降解",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R10",
+   "label": "E8->E10",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "在核内，NF-κB 转录激活 IL6 与 TNF 基因",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R11",
+   "label": "E8->E11",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "在核内，NF-κB 转录激活 IL6 与 TNF 基因",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:R12",
+   "label": "E11->E1",
+   "source": "tnfa.md",
+   "locator": "p1",
+   "quote": "新合成的 TNF 分泌到细胞外，形成正反馈回路",
+   "status": "verified",
+   "detail": ""
+  }
+ ],
+ "data_mapping": {
+  "entities": {
+   "E1": [
+    82.0,
+    24.0,
+    16.0,
+    9.0
+   ],
+   "E2": [
+    82.0,
+    44.7,
+    16.0,
+    9.0
+   ],
+   "E3": [
+    30.58,
+    64.9,
+    16.0,
+    9.0
+   ],
+   "E4": [
+    63.58,
+    64.9,
+    16.0,
+    9.0
+   ],
+   "E5": [
+    96.58,
+    64.9,
+    16.0,
+    9.0
+   ],
+   "E6": [
+    129.58,
+    64.9,
+    19.84,
+    9.0
+   ],
+   "E7": [
+    47.36,
+    82.4,
+    16.0,
+    9.0
+   ],
+   "E8": [
+    80.36,
+    82.4,
+    16.0,
+    9.0
+   ],
+   "E9": [
+    113.36,
+    82.4,
+    19.28,
+    9.0
+   ],
+   "E10": [
+    65.5,
+    105.9,
+    16.0,
+    9.0
+   ],
+   "E11": [
+    98.5,
+    105.9,
+    16.0,
+    9.0
+   ]
+  },
+  "legend": {
+   "relation_types": [
+    "activate",
+    "bind",
+    "degrade",
+    "inhibit",
+    "phosphorylate",
+    "recruit",
+    "transcribe",
+    "translate",
+    "ubiquitinate"
+   ],
+   "entries": [
+    {
+     "type": "activate",
+     "glyph": "→",
+     "label": "促进"
+    },
+    {
+     "type": "bind",
+     "glyph": "—",
+     "label": "结合"
+    },
+    {
+     "type": "degrade",
+     "glyph": "⊣",
+     "label": "降解"
+    },
+    {
+     "type": "inhibit",
+     "glyph": "⊣",
+     "label": "抑制"
+    },
+    {
+     "type": "phosphorylate",
+     "glyph": "→",
+     "label": "磷酸化"
+    },
+    {
+     "type": "recruit",
+     "glyph": "⇢",
+     "label": "募集"
+    },
+    {
+     "type": "transcribe",
+     "glyph": "→",
+     "label": "转录"
+    },
+    {
+     "type": "translate",
+     "glyph": "→",
+     "label": "翻译"
+    },
+    {
+     "type": "ubiquitinate",
+     "glyph": "→",
+     "label": "泛素化"
+    }
+   ]
+  }
+ },
+ "export_checks": {
+  "overall": "pass",
+  "dpi": 600,
+  "formats": [
+   "svg",
+   "pdf",
+   "png"
+  ],
+  "items": [
+   {
+    "check": "style.min_font",
+    "status": "pass",
+    "detail": "body font 7.2 pt (journal floor 6 pt)",
+    "severity": "fail"
+   },
+   {
+    "check": "style.min_stroke",
+    "status": "pass",
+    "detail": "relation stroke 0.85 pt",
+    "severity": "fail"
+   },
+   {
+    "check": "relations.opposing_pair",
+    "status": "pass",
+    "detail": "activation and inhibition are drawn with different heads"
+   },
+   {
+    "check": "layout.receptor_on_membrane",
+    "status": "pass",
+    "detail": "1 receptor(s) centred on membrane 'G2'",
+    "severity": "fail"
+   },
+   {
+    "check": "layout.membrane_straddle",
+    "status": "pass",
+    "detail": "no non-membrane element crosses the bilayer",
+    "severity": "warn"
+   },
+   {
+    "check": "graph.feedback_loop",
+    "status": "pass",
+    "detail": "feedback loop(s) present and marked: ['R12']",
+    "severity": "warn"
+   },
+   {
+    "check": "encoding.color_coverage",
+    "status": "pass",
+    "detail": "1 colour(s) declared and used",
+    "severity": "warn"
+   },
+   {
+    "check": "encoding.color_usage",
+    "status": "pass",
+    "detail": "every declared colour is applied to an element",
+    "severity": "warn"
+   },
+   {
+    "check": "encoding.width_declared",
+    "status": "pass",
+    "detail": "'width' channel documented with its scale"
+   },
+   {
+    "check": "svg.text_is_text",
+    "status": "pass",
+    "detail": "44 <text> elements, 0 empty; text left selectable",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.font_declared",
+    "status": "pass",
+    "detail": "font-family declared: ['Noto Sans CJK SC', 'NotoSans-Regular']",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.element_ids",
+    "status": "pass",
+    "detail": "missing element ids: nodes=[] edges=[]",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.layers",
+    "status": "pass",
+    "detail": "layer groups: ['layer-containers', 'layer-nodes', 'layer-edges', 'layer-labels']",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.physical_size",
+    "status": "pass",
+    "detail": "180.0 x 211.5 mm (canvas 180.0 x 211.5)",
+    "severity": "fail"
+   },
+   {
+    "check": "svg.no_outlined_text",
+    "status": "pass",
+    "detail": "no <font>/glyph definitions embedded",
+    "severity": "fail"
+   },
+   {
+    "check": "layout.no_overlap",
+    "status": "pass",
+    "detail": "no entity box overlaps",
+    "severity": "fail"
+   },
+   {
+    "check": "pdf.selectable_text",
+    "status": "pass",
+    "detail": "12/12 labels recoverable from PDF text layer; missing=[]",
+    "severity": "fail"
+   },
+   {
+    "check": "pdf.fonts_embedded",
+    "status": "pass",
+    "detail": "3 fonts, embedded=True; names/types=['yes']",
+    "severity": "fail"
+   },
+   {
+    "check": "pdf.page_size",
+    "status": "pass",
+    "detail": "180.0 x 211.5 mm (expected 180.0 x 211.5)",
+    "severity": "fail"
+   },
+   {
+    "check": "png.dpi",
+    "status": "pass",
+    "detail": "600 dpi (target 600)",
+    "severity": "fail"
+   },
+   {
+    "check": "png.mode",
+    "status": "pass",
+    "detail": "mode=RGB",
+    "severity": "fail"
+   },
+   {
+    "check": "png.pixels",
+    "status": "pass",
+    "detail": "4251x4996 px (expected ~4252x4996 at 600 dpi)",
+    "severity": "fail"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "path": "materials/tnfa.md",
+   "kind": "text",
+   "sha256": "ce74f531d369b3f40e3fc5691927b93d4c6038dcc8eb20db53bac59c2513ddbe",
+   "method": "utf-8",
+   "note": ""
+  }
+ ],
+ "uncertainty": [],
+ "change_log": [
+  {
+   "revision": 1,
+   "action": "created",
+   "detail": "rendered from spec.json",
+   "artifacts": [
+    "fig1.svg",
+    "fig1.pdf",
+    "fig1.png"
+   ]
+  }
+ ],
+ "limits": [],
+ "generated_by": {
+  "tool": "scifig",
+  "version": "1.0.0",
+  "scripts": "scripts/*.py",
+  "python": "3.12.4"
+ },
+ "output_contract_raw": {},
+ "summary": "relationship_schematic with 11 entities and 12 typed relations; status=success",
+ "constraints": {},
+ "source_text_dump": "evidence/source_text.md"
+}

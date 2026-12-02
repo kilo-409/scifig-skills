@@ -1,0 +1,141 @@
+{
+ "overall": "pass",
+ "dpi": 600,
+ "formats": [
+  "svg",
+  "pdf",
+  "png"
+ ],
+ "items": [
+  {
+   "check": "style.min_font",
+   "status": "pass",
+   "detail": "body font 7.2 pt (journal floor 6 pt)",
+   "severity": "fail"
+  },
+  {
+   "check": "style.min_stroke",
+   "status": "pass",
+   "detail": "relation stroke 0.85 pt",
+   "severity": "fail"
+  },
+  {
+   "check": "relations.opposing_pair",
+   "status": "pass",
+   "detail": "activation and inhibition are drawn with different heads"
+  },
+  {
+   "check": "layout.receptor_on_membrane",
+   "status": "pass",
+   "detail": "1 receptor(s) centred on membrane 'G2'",
+   "severity": "fail"
+  },
+  {
+   "check": "layout.membrane_straddle",
+   "status": "pass",
+   "detail": "no non-membrane element crosses the bilayer",
+   "severity": "warn"
+  },
+  {
+   "check": "graph.feedback_loop",
+   "status": "pass",
+   "detail": "feedback loop(s) present and marked: ['R12']",
+   "severity": "warn"
+  },
+  {
+   "check": "encoding.color_coverage",
+   "status": "pass",
+   "detail": "1 colour(s) declared and used",
+   "severity": "warn"
+  },
+  {
+   "check": "encoding.color_usage",
+   "status": "pass",
+   "detail": "every declared colour is applied to an element",
+   "severity": "warn"
+  },
+  {
+   "check": "encoding.width_declared",
+   "status": "pass",
+   "detail": "'width' channel documented with its scale"
+  },
+  {
+   "check": "svg.text_is_text",
+   "status": "pass",
+   "detail": "44 <text> elements, 0 empty; text left selectable",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.font_declared",
+   "status": "pass",
+   "detail": "font-family declared: ['Noto Sans CJK SC', 'NotoSans-Regular']",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.element_ids",
+   "status": "pass",
+   "detail": "missing element ids: nodes=[] edges=[]",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.layers",
+   "status": "pass",
+   "detail": "layer groups: ['layer-containers', 'layer-nodes', 'layer-edges', 'layer-labels']",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.physical_size",
+   "status": "pass",
+   "detail": "180.0 x 211.5 mm (canvas 180.0 x 211.5)",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.no_outlined_text",
+   "status": "pass",
+   "detail": "no <font>/glyph definitions embedded",
+   "severity": "fail"
+  },
+  {
+   "check": "layout.no_overlap",
+   "status": "pass",
+   "detail": "no entity box overlaps",
+   "severity": "fail"
+  },
+  {
+   "check": "pdf.selectable_text",
+   "status": "pass",
+   "detail": "12/12 labels recoverable from PDF text layer; missing=[]",
+   "severity": "fail"
+  },
+  {
+   "check": "pdf.fonts_embedded",
+   "status": "pass",
+   "detail": "3 fonts, embedded=True; names/types=['yes']",
+   "severity": "fail"
+  },
+  {
+   "check": "pdf.page_size",
+   "status": "pass",
+   "detail": "180.0 x 211.5 mm (expected 180.0 x 211.5)",
+   "severity": "fail"
+  },
+  {
+   "check": "png.dpi",
+   "status": "pass",
+   "detail": "600 dpi (target 600)",
+   "severity": "fail"
+  },
+  {
+   "check": "png.mode",
+   "status": "pass",
+   "detail": "mode=RGB",
+   "severity": "fail"
+  },
+  {
+   "check": "png.pixels",
+   "status": "pass",
+   "detail": "4251x4996 px (expected ~4252x4996 at 600 dpi)",
+   "severity": "fail"
+  }
+ ]
+}

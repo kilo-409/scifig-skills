@@ -1,0 +1,336 @@
+{
+ "case_id": "example-tnfa-nfkb",
+ "figure_id": "fig1",
+ "kind": "relationship_schematic",
+ "title": "TNF–NF-κB 炎症通路（EXAMPLE）",
+ "caption": "Example only: interface demo built from a short textbook-style material.",
+ "direction": "LR",
+ "canvas": {
+  "width_mm": 180,
+  "height_mm": 120,
+  "auto_expand": true,
+  "auto_height": true
+ },
+ "groups": [
+  {
+   "id": "G1",
+   "label": "Extracellular",
+   "fill": "#F5F7F8",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "以三聚体形式存在于细胞外空间"
+   }
+  },
+  {
+   "id": "G2",
+   "label": "Plasma membrane",
+   "kind": "membrane",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "结合并激活细胞膜上的受体 TNFR1"
+   }
+  },
+  {
+   "id": "G3",
+   "label": "Cytoplasm",
+   "fill": "#FAFBFC",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "招募接头蛋白 TRADD 到其胞内结构域"
+   }
+  },
+  {
+   "id": "G4",
+   "label": "Nucleus",
+   "fill": "#F3F6FA",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "NF-κB 二聚体转位进入细胞核"
+   }
+  }
+ ],
+ "entities": [
+  {
+   "id": "E1",
+   "label": "TNF",
+   "type": "protein",
+   "group": "G1",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "TNF 以三聚体形式存在于细胞外空间"
+   }
+  },
+  {
+   "id": "E2",
+   "label": "TNFR1",
+   "type": "receptor",
+   "group": "G2",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "结合并激活细胞膜上的受体 TNFR1"
+   }
+  },
+  {
+   "id": "E3",
+   "label": "TRADD",
+   "type": "protein",
+   "group": "G3",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "TNFR1 招募接头蛋白 TRADD"
+   }
+  },
+  {
+   "id": "E4",
+   "label": "TRAF2",
+   "type": "protein",
+   "group": "G3",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "TRADD 进一步募集 TRAF2 与 RIP1"
+   }
+  },
+  {
+   "id": "E5",
+   "label": "RIP1",
+   "type": "protein",
+   "group": "G3",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "TRADD 进一步募集 TRAF2 与 RIP1"
+   }
+  },
+  {
+   "id": "E6",
+   "label": "IKK complex",
+   "type": "complex",
+   "group": "G3",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "泛素化的 RIP1 招募并激活 IKK 复合物"
+   }
+  },
+  {
+   "id": "E7",
+   "label": "IκBα",
+   "type": "protein",
+   "group": "G3",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "IKK 复合物磷酸化 IκBα 的第 32 与 36 位丝氨酸"
+   }
+  },
+  {
+   "id": "E8",
+   "label": "NF-κB",
+   "type": "complex",
+   "group": "G3",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "静息状态下 IκBα 结合 NF-κB 并抑制其核转位"
+   }
+  },
+  {
+   "id": "E9",
+   "label": "Proteasome",
+   "type": "complex",
+   "group": "G3",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "磷酸化的 IκBα 随后经蛋白酶体降解"
+   }
+  },
+  {
+   "id": "E10",
+   "label": "IL6",
+   "type": "gene",
+   "group": "G4",
+   "color": "#D55E00",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "NF-κB 转录激活 IL6 与 TNF 基因"
+   }
+  },
+  {
+   "id": "E11",
+   "label": "TNF",
+   "type": "gene",
+   "group": "G4",
+   "color": "#D55E00",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "NF-κB 转录激活 IL6 与 TNF 基因"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "from": "E1",
+   "to": "E2",
+   "type": "bind",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "TNF 结合并激活细胞膜上的受体 TNFR1"
+   }
+  },
+  {
+   "id": "R2",
+   "from": "E2",
+   "to": "E3",
+   "type": "recruit",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "TNFR1 招募接头蛋白 TRADD"
+   }
+  },
+  {
+   "id": "R3",
+   "from": "E3",
+   "to": "E4",
+   "type": "recruit",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "TRADD 进一步募集 TRAF2 与 RIP1"
+   }
+  },
+  {
+   "id": "R4",
+   "from": "E3",
+   "to": "E5",
+   "type": "recruit",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "TRADD 进一步募集 TRAF2 与 RIP1"
+   }
+  },
+  {
+   "id": "R5",
+   "from": "E4",
+   "to": "E5",
+   "type": "ubiquitinate",
+   "label": "K63",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "TRAF2 作为 E3 连接酶对 RIP1 进行 K63 泛素化"
+   }
+  },
+  {
+   "id": "R6",
+   "from": "E5",
+   "to": "E6",
+   "type": "activate",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "泛素化的 RIP1 招募并激活 IKK 复合物"
+   }
+  },
+  {
+   "id": "R7",
+   "from": "E6",
+   "to": "E7",
+   "type": "phosphorylate",
+   "label": "S32/S36",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "IKK 复合物磷酸化 IκBα 的第 32 与 36 位丝氨酸"
+   }
+  },
+  {
+   "id": "R8",
+   "from": "E7",
+   "to": "E8",
+   "type": "inhibit",
+   "label": "sequestration",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "静息状态下 IκBα 结合 NF-κB 并抑制其核转位"
+   }
+  },
+  {
+   "id": "R9",
+   "from": "E7",
+   "to": "E9",
+   "type": "degrade",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "磷酸化的 IκBα 随后经蛋白酶体降解"
+   }
+  },
+  {
+   "id": "R10",
+   "from": "E8",
+   "to": "E10",
+   "type": "transcribe",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "在核内，NF-κB 转录激活 IL6 与 TNF 基因"
+   }
+  },
+  {
+   "id": "R11",
+   "from": "E8",
+   "to": "E11",
+   "type": "transcribe",
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "在核内，NF-κB 转录激活 IL6 与 TNF 基因"
+   }
+  },
+  {
+   "id": "R12",
+   "from": "E11",
+   "to": "E1",
+   "type": "translate",
+   "label": "feedback",
+   "feedback": true,
+   "evidence": {
+    "source": "tnfa.md",
+    "locator": "p1",
+    "quote": "新合成的 TNF 分泌到细胞外，形成正反馈回路"
+   }
+  }
+ ],
+ "encoding": [
+  {
+   "channel": "color",
+   "symbol": "#D55E00",
+   "meaning": "NF-κB 直接靶基因"
+  },
+  {
+   "channel": "width",
+   "meaning": "证据强度",
+   "scale": "线宽 ∝ 材料中支持该边的句子数"
+  }
+ ],
+ "legend": {
+  "show": true,
+  "position": "bottom-right"
+ }
+}

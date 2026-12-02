@@ -1,0 +1,105 @@
+[
+ {
+  "id": "E1",
+  "type": "protein",
+  "label": "TNF",
+  "rules": [],
+  "source": "tnfa.md",
+  "quote": "TNF 以三聚体形式存在于细胞外空间",
+  "warnings": []
+ },
+ {
+  "id": "E2",
+  "type": "receptor",
+  "label": "TNFR1",
+  "rules": [],
+  "source": "tnfa.md",
+  "quote": "结合并激活细胞膜上的受体 TNFR1",
+  "warnings": []
+ },
+ {
+  "id": "E3",
+  "type": "protein",
+  "label": "TRADD",
+  "rules": [],
+  "source": "tnfa.md",
+  "quote": "TNFR1 招募接头蛋白 TRADD",
+  "warnings": []
+ },
+ {
+  "id": "E4",
+  "type": "protein",
+  "label": "TRAF2",
+  "rules": [],
+  "source": "tnfa.md",
+  "quote": "TRADD 进一步募集 TRAF2 与 RIP1",
+  "warnings": []
+ },
+ {
+  "id": "E5",
+  "type": "protein",
+  "label": "RIP1",
+  "rules": [],
+  "source": "tnfa.md",
+  "quote": "TRADD 进一步募集 TRAF2 与 RIP1",
+  "warnings": []
+ },
+ {
+  "id": "E6",
+  "type": "complex",
+  "label": "IKK complex",
+  "rules": [],
+  "source": "tnfa.md",
+  "quote": "泛素化的 RIP1 招募并激活 IKK 复合物",
+  "warnings": []
+ },
+ {
+  "id": "E7",
+  "type": "protein",
+  "label": "IκBα",
+  "rules": [],
+  "source": "tnfa.md",
+  "quote": "IKK 复合物磷酸化 IκBα 的第 32 与 36 位丝氨酸",
+  "warnings": []
+ },
+ {
+  "id": "E8",
+  "type": "complex",
+  "label": "NF-κB",
+  "rules": [],
+  "source": "tnfa.md",
+  "quote": "静息状态下 IκBα 结合 NF-κB 并抑制其核转位",
+  "warnings": []
+ },
+ {
+  "id": "E9",
+  "type": "complex",
+  "label": "Proteasome",
+  "rules": [],
+  "source": "tnfa.md",
+  "quote": "磷酸化的 IκBα 随后经蛋白酶体降解",
+  "warnings": []
+ },
+ {
+  "id": "E10",
+  "type": "gene",
+  "label": "IL6",
+  "rules": [
+   "gene_italic"
+  ],
+  "source": "tnfa.md",
+  "quote": "NF-κB 转录激活 IL6 与 TNF 基因",
+  "warnings": []
+ },
+ {
+  "id": "E11",
+  "type": "gene",
+  "label": "TNF",
+  "rules": [
+   "gene_italic"
+  ],
+  "source": "tnfa.md",
+  "quote": "NF-κB 转录激活 IL6 与 TNF 基因",
+  "warnings": []
+ }
+]

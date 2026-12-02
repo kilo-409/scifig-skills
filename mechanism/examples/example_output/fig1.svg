@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="180.000mm" height="211.500mm" viewBox="0 0 510.236 599.528">
+<title>TNF–NF-κB 炎症通路（EXAMPLE）</title>
+<desc>Example only: interface demo built from a short textbook-style material.</desc>
+<metadata><scifig:provenance xmlns:scifig="https://scifig.local/ns">{
+ &quot;fonts&quot;: {
+  &quot;cjk&quot;: &quot;Noto Sans CJK SC&quot;,
+  &quot;latin&quot;: &quot;NotoSans-Regular&quot;
+ },
+ &quot;font_cjk&quot;: &quot;Noto Sans CJK SC&quot;,
+ &quot;font_latin&quot;: &quot;NotoSans-Regular&quot;,
+ &quot;style&quot;: &quot;default&quot;
+}</scifig:provenance></metadata>
+<rect id="canvas-bg" x="0" y="0" width="510.236" height="599.528" fill="#FFFFFF"/>
+<g id="layer-containers" inkscape:groupmode="layer" inkscape:label="containers" class="layer-containers">
+<g id="grp-G1" class="grp">
+<rect id="container-G1" x="8.504" y="51.024" width="493.228" height="56.693" rx="5.669" fill="#F5F7F8" fill-opacity="1" stroke="#C8CFD6" stroke-width="0.600" data-role="compartment" data-ref="G1" data-evidence="tnfa.md#p1:以三聚体形式存在于细胞外空间"/>
+<text id="label-G1" x="15.307" y="60.272" font-family="NotoSans-Regular" font-size="6.60" fill="#5A6472" text-anchor="start" xml:space="preserve" data-role="compartment-label" data-ref="G1" data-evidence="tnfa.md#p1:以三聚体形式存在于细胞外空间"><tspan x="15.307">Extracellular</tspan></text>
+</g>
+<g id="grp-G2" class="grp">
+<rect id="container-G2" x="8.504" y="131.811" width="493.228" height="15.307" rx="0.000" fill="#E8EEF2" fill-opacity="1" stroke="none" stroke-width="0.000" data-role="membrane" data-ref="G2" data-evidence="tnfa.md#p1:结合并激活细胞膜上的受体 TNFR1"/>
+<path id="membrane-outer-G2" d="M 3.00 46.50 L 177.00 46.50" fill="none" stroke="#C8CFD6" stroke-width="1.100" stroke-linejoin="round" stroke-linecap="butt" data-role="membrane-leaflet" data-ref="G2"/>
+<path id="membrane-inner-G2" d="M 3.00 51.90 L 177.00 51.90" fill="none" stroke="#C8CFD6" stroke-width="1.100" stroke-linejoin="round" stroke-linecap="butt" data-role="membrane-leaflet" data-ref="G2"/>
+<text id="label-G2" x="15.307" y="141.060" font-family="NotoSans-Regular" font-size="6.60" fill="#5A6472" text-anchor="start" xml:space="preserve" data-role="compartment-label" data-ref="G2" data-evidence="tnfa.md#p1:结合并激活细胞膜上的受体 TNFR1"><tspan x="15.307">Plasma membrane</tspan></text>
+</g>
+<g id="grp-G3" class="grp">
+<rect id="container-G3" x="8.504" y="166.961" width="493.228" height="106.299" rx="5.669" fill="#FAFBFC" fill-opacity="1" stroke="#C8CFD6" stroke-width="0.600" data-role="compartment" data-ref="G3" data-evidence="tnfa.md#p1:招募接头蛋白 TRADD 到其胞内结构域"/>
+<text id="label-G3" x="15.307" y="176.209" font-family="NotoSans-Regular" font-size="6.60" fill="#5A6472" text-anchor="start" xml:space="preserve" data-role="compartment-label" data-ref="G3" data-evidence="tnfa.md#p1:招募接头蛋白 TRADD 到其胞内结构域"><tspan x="15.307">Cytoplasm</tspan></text>
+</g>
+<g id="grp-G4" class="grp">
+<rect id="container-G4" x="8.504" y="283.181" width="493.228" height="56.693" rx="5.669" fill="#F3F6FA" fill-opacity="1" stroke="#C8CFD6" stroke-width="0.600" data-role="compartment" data-ref="G4" data-evidence="tnfa.md#p1:NF-κB 二聚体转位进入细胞核"/>
+<text id="label-G4" x="15.307" y="292.430" font-family="NotoSans-Regular" font-size="6.60" fill="#5A6472" text-anchor="start" xml:space="preserve" data-role="compartment-label" data-ref="G4" data-evidence="tnfa.md#p1:NF-κB 二聚体转位进入细胞核"><tspan x="15.307">Nucleus</tspan></text>
+</g>
+</g>
+<g id="layer-nodes" inkscape:groupmode="layer" inkscape:label="nodes" class="layer-nodes">
+<g id="grp-G1" class="grp">
+<rect id="node-E1" x="232.441" y="68.031" width="45.354" height="25.512" rx="3.969" fill="#E3F0F8" fill-opacity="1" stroke="#0072B2" stroke-width="0.700" data-role="entity" data-ref="E1" data-evidence="tnfa.md#p1:TNF 以三聚体形式存在于细胞外空间"/>
+</g>
+<g id="grp-G2" class="grp">
+<rect id="node-E2" x="232.441" y="126.709" width="45.354" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="E2" data-evidence="tnfa.md#p1:结合并激活细胞膜上的受体 TNFR1"/>
+</g>
+<g id="grp-G3" class="grp">
+<rect id="node-E3" x="86.679" y="183.969" width="45.354" height="25.512" rx="3.969" fill="#E3F0F8" fill-opacity="1" stroke="#0072B2" stroke-width="0.700" data-role="entity" data-ref="E3" data-evidence="tnfa.md#p1:TNFR1 招募接头蛋白 TRADD"/>
+<rect id="node-E4" x="180.223" y="183.969" width="45.354" height="25.512" rx="3.969" fill="#E3F0F8" fill-opacity="1" stroke="#0072B2" stroke-width="0.700" data-role="entity" data-ref="E4" data-evidence="tnfa.md#p1:TRADD 进一步募集 TRAF2 与 RIP1"/>
+<rect id="node-E5" x="273.766" y="183.969" width="45.354" height="25.512" rx="3.969" fill="#E3F0F8" fill-opacity="1" stroke="#0072B2" stroke-width="0.700" data-role="entity" data-ref="E5" data-evidence="tnfa.md#p1:TRADD 进一步募集 TRAF2 与 RIP1"/>
+<rect id="node-E6" x="367.309" y="183.969" width="56.248" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="E6" data-evidence="tnfa.md#p1:泛素化的 RIP1 招募并激活 IKK 复合物"/>
+<rect id="node-E7" x="134.247" y="233.575" width="45.354" height="25.512" rx="3.969" fill="#E3F0F8" fill-opacity="1" stroke="#0072B2" stroke-width="0.700" data-role="entity" data-ref="E7" data-evidence="tnfa.md#p1:IKK 复合物磷酸化 IκBα 的第 32 与 36 位丝氨酸"/>
+<rect id="node-E8" x="227.790" y="233.575" width="45.354" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="E8" data-evidence="tnfa.md#p1:静息状态下 IκBα 结合 NF-κB 并抑制其核转位"/>
+<rect id="node-E9" x="321.333" y="233.575" width="54.657" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="E9" data-evidence="tnfa.md#p1:磷酸化的 IκBα 随后经蛋白酶体降解"/>
+</g>
+<g id="grp-G4" class="grp">
+<rect id="node-E10" x="185.669" y="300.189" width="45.354" height="25.512" rx="3.969" fill="#FBE8E0" fill-opacity="1" stroke="#D55E00" stroke-width="0.700" data-role="entity" data-ref="E10" data-evidence="tnfa.md#p1:NF-κB 转录激活 IL6 与 TNF 基因"/>
+<rect id="node-E11" x="279.213" y="300.189" width="45.354" height="25.512" rx="3.969" fill="#FBE8E0" fill-opacity="1" stroke="#D55E00" stroke-width="0.700" data-role="entity" data-ref="E11" data-evidence="tnfa.md#p1:NF-κB 转录激活 IL6 与 TNF 基因"/>
+</g>
+<polygon id="head-R2" points="132.034,190.346 140.821,187.087 140.821,193.606" fill="#56B4E9" stroke="#56B4E9" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="R2" data-evidence="tnfa.md#p1:TNFR1 招募接头蛋白 TRADD"/>
+<polygon id="head-R3" points="180.223,196.724 171.435,199.984 171.435,193.465" fill="#56B4E9" stroke="#56B4E9" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="R3" data-evidence="tnfa.md#p1:TRADD 进一步募集 TRAF2 与 RIP1"/>
+<polygon id="head-R4" points="273.766,192.472 264.979,195.732 264.979,189.213" fill="#56B4E9" stroke="#56B4E9" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="R4" data-evidence="tnfa.md#p1:TRADD 进一步募集 TRAF2 与 RIP1"/>
+<polygon id="head-R5" points="273.766,200.976 264.979,204.236 264.979,197.717" fill="#D55E00" stroke="#D55E00" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="R5" data-evidence="tnfa.md#p1:TRAF2 作为 E3 连接酶对 RIP1 进行 K63 泛素化"/>
+<polygon id="head-R6" points="367.309,192.472 358.522,195.732 358.522,189.213" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="R6" data-evidence="tnfa.md#p1:泛素化的 RIP1 招募并激活 IKK 复合物"/>
+<polygon id="head-R7" points="179.601,239.953 188.388,236.693 188.388,243.213" fill="#0072B2" stroke="#0072B2" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="R7" data-evidence="tnfa.md#p1:IKK 复合物磷酸化 IκBα 的第 32 与 36 位丝氨酸"/>
+<polygon id="head-R10" points="231.024,312.945 222.236,316.205 222.236,309.685" fill="#8C6D31" stroke="#8C6D31" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="R10" data-evidence="tnfa.md#p1:在核内，NF-κB 转录激活 IL6 与 TNF 基因"/>
+<polygon id="head-R11" points="279.213,308.693 288.000,305.433 288.000,311.953" fill="#8C6D31" stroke="#8C6D31" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="R11" data-evidence="tnfa.md#p1:在核内，NF-κB 转录激活 IL6 与 TNF 基因"/>
+<polygon id="head-R12" points="277.795,85.039 286.583,81.780 286.583,88.299" fill="#8C6D31" stroke="#8C6D31" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="R12" data-evidence="tnfa.md#p1:新合成的 TNF 分泌到细胞外，形成正反馈回路"/>
+<rect id="legend-box" x="302.790" y="348.378" width="187.604" height="231.307" rx="3.402" fill="#FFFFFF" fill-opacity="1" stroke="#C8CFD6" stroke-width="0.400" data-role="legend"/>
+<polygon id="legend-head-1" points="322.633,373.890 314.412,371.055 314.412,376.724" fill="#56B4E9" stroke="#56B4E9" stroke-width="0.200" stroke-linejoin="round" data-role="polygon"/>
+<polygon id="legend-head-2" points="322.633,388.630 314.412,385.795 314.412,391.465" fill="#D55E00" stroke="#D55E00" stroke-width="0.200" stroke-linejoin="round" data-role="polygon"/>
+<polygon id="legend-head-3" points="322.633,403.370 314.412,400.535 314.412,406.205" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.200" stroke-linejoin="round" data-role="polygon"/>
+<polygon id="legend-head-4" points="322.633,418.110 314.412,415.276 314.412,420.945" fill="#0072B2" stroke="#0072B2" stroke-width="0.200" stroke-linejoin="round" data-role="polygon"/>
+<polygon id="legend-head-7" points="322.633,462.331 314.412,459.496 314.412,465.165" fill="#8C6D31" stroke="#8C6D31" stroke-width="0.200" stroke-linejoin="round" data-role="polygon"/>
+<polygon id="legend-head-8" points="322.633,477.071 314.412,474.236 314.412,479.906" fill="#8C6D31" stroke="#8C6D31" stroke-width="0.200" stroke-linejoin="round" data-role="polygon"/>
+<rect id="legend-swatch-9" x="312.428" y="487.276" width="9.071" height="9.071" rx="1.984" fill="#E3F0F8" fill-opacity="1" stroke="#0072B2" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-10" x="312.428" y="502.016" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-11" x="312.428" y="516.756" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-12" x="312.428" y="531.496" width="9.071" height="9.071" rx="1.984" fill="#FBE8E0" fill-opacity="1" stroke="#D55E00" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-enc-13" x="307.892" y="546.236" width="9.071" height="9.071" rx="1.701" fill="#D55E00" fill-opacity="1" stroke="#D55E00" stroke-width="0.300" data-role="legend-encoding"/>
+</g>
+<g id="layer-edges" inkscape:groupmode="layer" inkscape:label="edges" class="layer-edges">
+<path id="edge-R1" d="M 277.795 76.535 L 285.165 76.535 L 285.165 135.213 L 232.441 135.213" fill="none" stroke="#5A6472" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="R1" data-evidence="tnfa.md#p1:TNF 结合并激活细胞膜上的受体 TNFR1"/>
+<path id="edge-R2" d="M 232.441 143.717 L 139.404 143.717 L 139.404 190.346 L 132.034 190.346" fill="none" stroke="#56B4E9" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="2,1" data-role="relation" data-ref="R2" data-evidence="tnfa.md#p1:TNFR1 招募接头蛋白 TRADD"/>
+<ellipse id="badge-R2" cx="158.922" cy="143.717" rx="4.252" ry="4.252" fill="#FFFFFF" stroke="#56B4E9" stroke-width="0.550" data-role="relation-badge" data-ref="R2"/>
+<text id="badgetext-R2" x="154.670" y="144.420" font-family="NotoSans-Regular" font-size="4.60" fill="#56B4E9" text-anchor="start" xml:space="preserve" data-role="relation-badge-text" data-ref="R2"><tspan x="154.670">R</tspan></text>
+<path id="edge-R3" d="M 132.034 196.724 L 180.223 196.724" fill="none" stroke="#56B4E9" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="2,1" data-role="relation" data-ref="R3" data-evidence="tnfa.md#p1:TRADD 进一步募集 TRAF2 与 RIP1"/>
+<ellipse id="badge-R3" cx="156.128" cy="196.724" rx="4.252" ry="4.252" fill="#FFFFFF" stroke="#56B4E9" stroke-width="0.550" data-role="relation-badge" data-ref="R3"/>
+<text id="badgetext-R3" x="151.876" y="197.428" font-family="NotoSans-Regular" font-size="4.60" fill="#56B4E9" text-anchor="start" xml:space="preserve" data-role="relation-badge-text" data-ref="R3"><tspan x="151.876">R</tspan></text>
+<path id="edge-R4" d="M 132.034 203.102 L 139.404 203.102 L 139.404 217.984 L 266.396 217.984 L 266.396 192.472 L 273.766 192.472" fill="none" stroke="#56B4E9" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="2,1" data-role="relation" data-ref="R4" data-evidence="tnfa.md#p1:TRADD 进一步募集 TRAF2 与 RIP1"/>
+<ellipse id="badge-R4" cx="208.215" cy="217.984" rx="4.252" ry="4.252" fill="#FFFFFF" stroke="#56B4E9" stroke-width="0.550" data-role="relation-badge" data-ref="R4"/>
+<text id="badgetext-R4" x="203.963" y="218.688" font-family="NotoSans-Regular" font-size="4.60" fill="#56B4E9" text-anchor="start" xml:space="preserve" data-role="relation-badge-text" data-ref="R4"><tspan x="203.963">R</tspan></text>
+<path id="edge-R5" d="M 225.577 196.724 L 232.947 196.724 L 232.947 200.976 L 273.766 200.976" fill="none" stroke="#D55E00" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="3,1.2" data-role="relation" data-ref="R5" data-evidence="tnfa.md#p1:TRAF2 作为 E3 连接酶对 RIP1 进行 K63 泛素化"/>
+<ellipse id="badge-R5" cx="238.106" cy="200.976" rx="5.386" ry="5.386" fill="#FFFFFF" stroke="#D55E00" stroke-width="0.550" data-role="relation-badge" data-ref="R5"/>
+<text id="badgetext-R5" x="232.720" y="200.546" font-family="NotoSans-Regular" font-size="4.60" fill="#D55E00" text-anchor="start" xml:space="preserve" data-role="relation-badge-text" data-ref="R5"><tspan x="232.720">Ub</tspan></text>
+<rect id="edgelabel-bg-R5" x="240.252" y="195.203" width="14.588" height="11.547" rx="0.000" fill="#FFFFFF" fill-opacity="1" stroke="none" stroke-width="0.000" data-role="edge-label-bg" data-ref="R5"/>
+<path id="edge-R6" d="M 319.120 196.724 L 326.490 196.724 L 326.490 192.472 L 367.309 192.472" fill="none" stroke="#1A1A1A" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="R6" data-evidence="tnfa.md#p1:泛素化的 RIP1 招募并激活 IKK 复合物"/>
+<path id="edge-R7" d="M 367.309 200.976 L 359.939 200.976 L 359.939 225.071 L 186.971 225.071 L 186.971 239.953 L 179.601 239.953" fill="none" stroke="#0072B2" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="R7" data-evidence="tnfa.md#p1:IKK 复合物磷酸化 IκBα 的第 32 与 36 位丝氨酸"/>
+<ellipse id="badge-R7" cx="318.865" cy="225.071" rx="4.252" ry="4.252" fill="#FFFFFF" stroke="#0072B2" stroke-width="0.550" data-role="relation-badge" data-ref="R7"/>
+<text id="badgetext-R7" x="314.613" y="225.774" font-family="NotoSans-Regular" font-size="4.60" fill="#0072B2" text-anchor="start" xml:space="preserve" data-role="relation-badge-text" data-ref="R7"><tspan x="314.613">P</tspan></text>
+<rect id="edgelabel-bg-R7" x="263.999" y="219.298" width="28.125" height="11.547" rx="0.000" fill="#FFFFFF" fill-opacity="1" stroke="none" stroke-width="0.000" data-role="edge-label-bg" data-ref="R7"/>
+<path id="edge-R8" d="M 179.601 246.331 L 186.971 246.331 L 186.971 242.079 L 227.790 242.079" fill="none" stroke="#B2182B" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="R8" data-evidence="tnfa.md#p1:静息状态下 IκBα 结合 NF-κB 并抑制其核转位"/>
+<path id="head-R8" d="M 227.790 247.748 L 227.790 236.409" fill="none" stroke="#B2182B" stroke-width="1.600" stroke-linejoin="round" stroke-linecap="butt" data-role="inhibition-bar" data-ref="R8" data-evidence="tnfa.md#p1:静息状态下 IκBα 结合 NF-κB 并抑制其核转位"/>
+<rect id="edgelabel-bg-R8" x="182.779" y="236.305" width="45.972" height="11.547" rx="0.000" fill="#FFFFFF" fill-opacity="1" stroke="none" stroke-width="0.000" data-role="edge-label-bg" data-ref="R8"/>
+<path id="edge-R9" d="M 179.601 252.709 L 186.971 252.709 L 186.971 267.591 L 313.963 267.591 L 313.963 246.331 L 321.333 246.331" fill="none" stroke="#7F7F7F" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="1.2,1.2" data-role="relation" data-ref="R9" data-evidence="tnfa.md#p1:磷酸化的 IκBα 随后经蛋白酶体降解"/>
+<path id="head-R9" d="M 321.333 252.000 L 321.333 240.661" fill="none" stroke="#7F7F7F" stroke-width="1.600" stroke-linejoin="round" stroke-linecap="butt" data-role="inhibition-bar" data-ref="R9" data-evidence="tnfa.md#p1:磷酸化的 IκBα 随后经蛋白酶体降解"/>
+<ellipse id="badge-R9" cx="253.656" cy="267.591" rx="5.386" ry="5.386" fill="#FFFFFF" stroke="#7F7F7F" stroke-width="0.550" data-role="relation-badge" data-ref="R9"/>
+<text id="badgetext-R9" x="248.270" y="267.160" font-family="NotoSans-Regular" font-size="4.60" fill="#7F7F7F" text-anchor="start" xml:space="preserve" data-role="relation-badge-text" data-ref="R9"><tspan x="248.270">Deg</tspan></text>
+<path id="edge-R10" d="M 227.790 250.583 L 220.420 250.583 L 220.420 312.945 L 231.024 312.945" fill="none" stroke="#8C6D31" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="R10" data-evidence="tnfa.md#p1:在核内，NF-κB 转录激活 IL6 与 TNF 基因"/>
+<ellipse id="badge-R10" cx="220.420" cy="283.381" rx="4.252" ry="4.252" fill="#FFFFFF" stroke="#8C6D31" stroke-width="0.550" data-role="relation-badge" data-ref="R10"/>
+<text id="badgetext-R10" x="216.168" y="284.084" font-family="NotoSans-Regular" font-size="4.60" fill="#8C6D31" text-anchor="start" xml:space="preserve" data-role="relation-badge-text" data-ref="R10"><tspan x="216.168">T</tspan></text>
+<path id="edge-R11" d="M 273.144 246.331 L 280.514 246.331 L 280.514 308.693 L 279.213 308.693" fill="none" stroke="#8C6D31" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="R11" data-evidence="tnfa.md#p1:在核内，NF-κB 转录激活 IL6 与 TNF 基因"/>
+<ellipse id="badge-R11" cx="280.514" cy="274.478" rx="4.252" ry="4.252" fill="#FFFFFF" stroke="#8C6D31" stroke-width="0.550" data-role="relation-badge" data-ref="R11"/>
+<text id="badgetext-R11" x="276.262" y="275.181" font-family="NotoSans-Regular" font-size="4.60" fill="#8C6D31" text-anchor="start" xml:space="preserve" data-role="relation-badge-text" data-ref="R11"><tspan x="276.262">T</tspan></text>
+<path id="edge-R12" d="M 279.213 317.197 L 281.648 317.197 L 281.648 217.984 L 271.843 217.984 L 271.843 160.724 L 285.165 160.724 L 285.165 85.039 L 277.795 85.039" fill="none" stroke="#8C6D31" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="2,1" data-role="relation" data-ref="R12" data-evidence="tnfa.md#p1:新合成的 TNF 分泌到细胞外，形成正反馈回路"/>
+<ellipse id="badge-R12" cx="281.648" cy="234.803" rx="5.386" ry="5.386" fill="#FFFFFF" stroke="#8C6D31" stroke-width="0.550" data-role="relation-badge" data-ref="R12"/>
+<text id="badgetext-R12" x="276.262" y="234.373" font-family="NotoSans-Regular" font-size="4.60" fill="#8C6D31" text-anchor="start" xml:space="preserve" data-role="relation-badge-text" data-ref="R12"><tspan x="276.262">TL</tspan></text>
+<rect id="edgelabel-bg-R12" x="262.070" y="154.951" width="32.038" height="11.547" rx="0.000" fill="#FFFFFF" fill-opacity="1" stroke="none" stroke-width="0.000" data-role="edge-label-bg" data-ref="R12"/>
+<path id="legend-glyph-0" d="M 312.428 359.150 L 322.633 359.150" fill="none" stroke="#5A6472" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="path"/>
+<path id="legend-glyph-1" d="M 312.428 373.890 L 322.633 373.890" fill="none" stroke="#56B4E9" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="2,1" data-role="path"/>
+<path id="legend-glyph-2" d="M 312.428 388.630 L 322.633 388.630" fill="none" stroke="#D55E00" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="3,1.2" data-role="path"/>
+<path id="legend-glyph-3" d="M 312.428 403.370 L 322.633 403.370" fill="none" stroke="#1A1A1A" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="path"/>
+<path id="legend-glyph-4" d="M 312.428 418.110 L 322.633 418.110" fill="none" stroke="#0072B2" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="path"/>
+<path id="legend-glyph-5" d="M 312.428 432.850 L 322.633 432.850" fill="none" stroke="#B2182B" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="path"/>
+<path id="legend-bar-5" d="M 322.633 427.748 L 322.633 437.953" fill="none" stroke="#B2182B" stroke-width="1.600" stroke-linejoin="round" stroke-linecap="butt" data-role="path"/>
+<path id="legend-glyph-6" d="M 312.428 447.591 L 322.633 447.591" fill="none" stroke="#7F7F7F" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="1.2,1.2" data-role="path"/>
+<path id="legend-bar-6" d="M 322.633 442.488 L 322.633 452.693" fill="none" stroke="#7F7F7F" stroke-width="1.600" stroke-linejoin="round" stroke-linecap="butt" data-role="path"/>
+<path id="legend-glyph-7" d="M 312.428 462.331 L 322.633 462.331" fill="none" stroke="#8C6D31" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="path"/>
+<path id="legend-glyph-8" d="M 312.428 477.071 L 322.633 477.071" fill="none" stroke="#8C6D31" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="2,1" data-role="path"/>
+</g>
+<g id="layer-labels" inkscape:groupmode="layer" inkscape:label="labels" class="layer-labels">
+<g id="grp-G1" class="grp">
+<text id="text-E1" x="255.118" y="81.795" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="E1" data-evidence="tnfa.md#p1:TNF 以三聚体形式存在于细胞外空间"><tspan x="255.118">TNF</tspan></text>
+</g>
+<g id="grp-G2" class="grp">
+<text id="text-E2" x="255.118" y="140.473" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="E2" data-evidence="tnfa.md#p1:结合并激活细胞膜上的受体 TNFR1"><tspan x="255.118">TNFR1</tspan></text>
+</g>
+<g id="grp-G3" class="grp">
+<text id="text-E3" x="109.356" y="197.732" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="E3" data-evidence="tnfa.md#p1:TNFR1 招募接头蛋白 TRADD"><tspan x="109.356">TRADD</tspan></text>
+<text id="text-E4" x="202.900" y="197.732" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="E4" data-evidence="tnfa.md#p1:TRADD 进一步募集 TRAF2 与 RIP1"><tspan x="202.900">TRAF2</tspan></text>
+<text id="text-E5" x="296.443" y="197.732" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="E5" data-evidence="tnfa.md#p1:TRADD 进一步募集 TRAF2 与 RIP1"><tspan x="296.443">RIP1</tspan></text>
+<text id="text-E6" x="395.433" y="197.732" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="E6" data-evidence="tnfa.md#p1:泛素化的 RIP1 招募并激活 IKK 复合物"><tspan x="395.433">IKK complex</tspan></text>
+<text id="text-E7" x="156.924" y="247.339" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="E7" data-evidence="tnfa.md#p1:IKK 复合物磷酸化 IκBα 的第 32 与 36 位丝氨酸"><tspan x="156.924">IκBα</tspan></text>
+<text id="text-E8" x="250.467" y="247.339" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="E8" data-evidence="tnfa.md#p1:静息状态下 IκBα 结合 NF-κB 并抑制其核转位"><tspan x="250.467">NF-κB</tspan></text>
+<text id="text-E9" x="348.661" y="247.339" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="E9" data-evidence="tnfa.md#p1:磷酸化的 IκBα 随后经蛋白酶体降解"><tspan x="348.661">Proteasome</tspan></text>
+</g>
+<g id="grp-G4" class="grp">
+<text id="text-E10" x="208.346" y="313.953" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="E10" data-evidence="tnfa.md#p1:NF-κB 转录激活 IL6 与 TNF 基因"><tspan x="208.346" font-style="italic">IL6</tspan></text>
+<text id="text-E11" x="301.890" y="313.953" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="E11" data-evidence="tnfa.md#p1:NF-κB 转录激活 IL6 与 TNF 基因"><tspan x="301.890" font-style="italic">TNF</tspan></text>
+</g>
+<text id="edgelabel-R5" x="247.545" y="202.042" font-family="NotoSans-Regular" font-size="6.60" fill="#D55E00" text-anchor="middle" xml:space="preserve" data-role="edge-label" data-ref="R5" data-evidence="tnfa.md#p1:TRAF2 作为 E3 连接酶对 RIP1 进行 K63 泛素化"><tspan x="247.545">K63</tspan></text>
+<text id="edgelabel-R7" x="278.061" y="226.137" font-family="NotoSans-Regular" font-size="6.60" fill="#0072B2" text-anchor="middle" xml:space="preserve" data-role="edge-label" data-ref="R7" data-evidence="tnfa.md#p1:IKK 复合物磷酸化 IκBα 的第 32 与 36 位丝氨酸"><tspan x="278.061">S32/S36</tspan></text>
+<text id="edgelabel-R8" x="205.765" y="243.144" font-family="NotoSans-Regular" font-size="6.60" fill="#B2182B" text-anchor="middle" xml:space="preserve" data-role="edge-label" data-ref="R8" data-evidence="tnfa.md#p1:静息状态下 IκBα 结合 NF-κB 并抑制其核转位"><tspan x="205.765">sequestration</tspan></text>
+<text id="edgelabel-R12" x="278.089" y="161.790" font-family="NotoSans-Regular" font-size="6.60" fill="#8C6D31" text-anchor="middle" xml:space="preserve" data-role="edge-label" data-ref="R12" data-evidence="tnfa.md#p1:新合成的 TNF 分泌到细胞外，形成正反馈回路"><tspan x="278.089">feedback</tspan></text>
+<text id="figure-title" x="19.843" y="27.443" font-family="Noto Sans CJK SC" font-size="9.50" font-weight="bold" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="title"><tspan x="19.843">TNF–NF-κB 炎症通路（EXAMPLE）</tspan></text>
+<text id="legend-text-1" x="327.168" y="360.338" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="bind"><tspan x="327.168">结合</tspan></text>
+<text id="legend-text-2" x="327.168" y="375.078" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="recruit"><tspan x="327.168">募集</tspan></text>
+<text id="legend-text-3" x="327.168" y="389.818" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="ubiquitinate"><tspan x="327.168">泛素化</tspan></text>
+<text id="legend-text-4" x="327.168" y="404.558" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="activate"><tspan x="327.168">促进</tspan></text>
+<text id="legend-text-5" x="327.168" y="419.298" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="phosphorylate"><tspan x="327.168">磷酸化</tspan></text>
+<text id="legend-text-6" x="327.168" y="434.038" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="inhibit"><tspan x="327.168">抑制</tspan></text>
+<text id="legend-text-7" x="327.168" y="448.779" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="degrade"><tspan x="327.168">降解</tspan></text>
+<text id="legend-text-8" x="327.168" y="463.519" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="transcribe"><tspan x="327.168">转录</tspan></text>
+<text id="legend-text-9" x="327.168" y="478.259" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="translate"><tspan x="327.168">翻译</tspan></text>
+<text id="legend-text-10" x="327.168" y="492.999" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="protein"><tspan x="327.168">protein</tspan></text>
+<text id="legend-text-11" x="327.168" y="507.739" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="receptor"><tspan x="327.168">receptor</tspan></text>
+<text id="legend-text-12" x="327.168" y="522.479" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="complex"><tspan x="327.168">complex</tspan></text>
+<text id="legend-text-13" x="327.168" y="537.219" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="gene"><tspan x="327.168">gene</tspan></text>
+<text id="legend-text-14" x="327.168" y="551.960" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="enc:color"><tspan x="327.168">color: NF-κB 直接靶基因</tspan></text>
+<path id="legend-swatch-enc-14" d="M 107.62 199.50 L 112.82 199.50" fill="none" stroke="#1A1A1A" stroke-width="1.600" stroke-linejoin="round" stroke-linecap="butt" data-role="legend-encoding"/>
+<text id="legend-text-15" x="327.168" y="566.700" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="enc:width"><tspan x="327.168">width: 证据强度 (线宽 ∝ 材料中支持该边的句子数)</tspan></text>
+</g>
+</svg>

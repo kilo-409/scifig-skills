@@ -7,6 +7,7 @@
 |---|---|---|
 | [`schematic/`](schematic/) | `scientific-figure-schematic` | 从论文/文字材料画机制图、通路图、流程图：实体与关系类型化，引文回查，分层可编辑 SVG |
 | [`data-chart/`](data-chart/) | `source-value-chart` | 从数据表画柱/线/散点/箱线/热图与多面板图：每个图元记录源行列，导出后从 SVG 反读校验数值 |
+| [`mechanism/`](mechanism/) | `biological-mechanism-pathway` | 从论文材料画生物机制图、通路图：基因/蛋白命名规范、相互作用语义、跨膜与区室位置、编码图例 |
 
 两者共用同一套主张：**图上的每个元素都要能追到来源**（原文的句子，或表格的某行某列），
 **交付物必须同时包含可编辑源文件与合规导出件**，**检查结果要能被他人在不看代码的情况下复核**。
@@ -27,7 +28,12 @@ python3 run_chart.py --input ../examples/example_case --out /tmp/ex2 \
         --spec ../examples/example_case/spec.json --formats svg,pdf,png
 ```
 
-预期：前者 `status=success`、15 项检查 `pass`；后者 `status=success`、图元反读 `6/6`。
+# 生物机制图
+cd ../../mechanism/scripts
+python3 run.py --input ../examples/example_tnfa --out /tmp/ex3 --spec ../examples/example_tnfa/spec.json --formats svg,pdf,png
+
+预期：`schematic` `status=success` 且 15 项检查 `pass`；`data-chart` 图元反读 `6/6`；
+`mechanism` 22 项检查 `pass`（含受体居中于膜、反馈环标记、配色双向覆盖）。
 
 ## 依赖
 
