@@ -1,0 +1,375 @@
+{
+ "case_id": "example-flow-reactor",
+ "figure_id": "fig1",
+ "kind": "apparatus",
+ "title": "连续流光催化反应装置（EXAMPLE）",
+ "direction": "LR",
+ "canvas": {
+  "width_mm": 180,
+  "height_mm": 90,
+  "auto_expand": true
+ },
+ "components": [
+  {
+   "id": "U1",
+   "label": "储液瓶",
+   "type": "vessel",
+   "step": 1,
+   "ports": [
+    {
+     "id": "out",
+     "role": "out",
+     "side": "right"
+    }
+   ],
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "储液瓶中的底物溶液经蠕动泵"
+   }
+  },
+  {
+   "id": "U2",
+   "label": "蠕动泵",
+   "type": "pump",
+   "step": 2,
+   "ports": [
+    {
+     "id": "in",
+     "role": "in",
+     "side": "left"
+    },
+    {
+     "id": "out",
+     "role": "out",
+     "side": "right"
+    }
+   ],
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "底物溶液经蠕动泵以 5 mL/min 送入混合器"
+   }
+  },
+  {
+   "id": "U3",
+   "label": "混合器",
+   "type": "mixer",
+   "step": 3,
+   "ports": [
+    {
+     "id": "in_l",
+     "role": "in",
+     "side": "left",
+     "at": 0.35
+    },
+    {
+     "id": "in_t",
+     "role": "in",
+     "side": "top",
+     "at": 0.5
+    },
+    {
+     "id": "out",
+     "role": "out",
+     "side": "right"
+    }
+   ],
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "混合器同时接收来自气瓶的氮气"
+   }
+  },
+  {
+   "id": "U4",
+   "label": "光反应器",
+   "type": "reactor",
+   "step": 4,
+   "ports": [
+    {
+     "id": "in",
+     "role": "in",
+     "side": "left"
+    },
+    {
+     "id": "out",
+     "role": "out",
+     "side": "right"
+    },
+    {
+     "id": "vent",
+     "role": "out",
+     "side": "top",
+     "at": 0.7
+    },
+    {
+     "id": "window",
+     "role": "in",
+     "side": "bottom",
+     "at": 0.3
+    }
+   ],
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "混合后的气液两相进入光反应器"
+   }
+  },
+  {
+   "id": "U5",
+   "label": "冷阱",
+   "type": "trap",
+   "step": 5,
+   "ports": [
+    {
+     "id": "in",
+     "role": "in",
+     "side": "left"
+    },
+    {
+     "id": "out",
+     "role": "out",
+     "side": "right"
+    }
+   ],
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "反应液流出光反应器后进入冷阱"
+   }
+  },
+  {
+   "id": "U6",
+   "label": "紫外检测器",
+   "type": "detector",
+   "step": 6,
+   "ports": [
+    {
+     "id": "in",
+     "role": "in",
+     "side": "left"
+    },
+    {
+     "id": "out",
+     "role": "out",
+     "side": "right"
+    },
+    {
+     "id": "data",
+     "role": "out",
+     "side": "bottom"
+    }
+   ],
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "冷阱出口连接到紫外检测器"
+   }
+  },
+  {
+   "id": "U7",
+   "label": "馏分收集器",
+   "type": "collector",
+   "step": 7,
+   "ports": [
+    {
+     "id": "in",
+     "role": "in",
+     "side": "left"
+    }
+   ],
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "检测器出口的产物进入馏分收集器"
+   }
+  },
+  {
+   "id": "U8",
+   "label": "氮气瓶",
+   "type": "gas",
+   "ports": [
+    {
+     "id": "out",
+     "role": "out",
+     "side": "bottom"
+    }
+   ],
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "混合器同时接收来自气瓶的氮气"
+   }
+  },
+  {
+   "id": "U9",
+   "label": "计算机",
+   "type": "computer",
+   "ports": [
+    {
+     "id": "in",
+     "role": "in",
+     "side": "top"
+    }
+   ],
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "通过数据线把信号传输到计算机"
+   }
+  },
+  {
+   "id": "U10",
+   "label": "LED 365 nm",
+   "type": "lightsource",
+   "ports": [
+    {
+     "id": "out",
+     "role": "out",
+     "side": "bottom"
+    }
+   ],
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "光反应器配有 365 nm LED 光源"
+   }
+  },
+  {
+   "id": "U11",
+   "label": "尾气出口",
+   "type": "vent",
+   "ports": [
+    {
+     "id": "in",
+     "role": "in",
+     "side": "left"
+    }
+   ],
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "氮气尾气从光反应器顶部排出"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "C1",
+   "from": "U1:out",
+   "to": "U2:in",
+   "medium": "liquid",
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "储液瓶中的底物溶液经蠕动泵"
+   }
+  },
+  {
+   "id": "C2",
+   "from": "U2:out",
+   "to": "U3:in_l",
+   "medium": "liquid",
+   "label": "5 mL/min",
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "底物溶液经蠕动泵以 5 mL/min 送入混合器"
+   }
+  },
+  {
+   "id": "C3",
+   "from": "U8:out",
+   "to": "U3:in_t",
+   "medium": "gas",
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "混合器同时接收来自气瓶的氮气"
+   }
+  },
+  {
+   "id": "C4",
+   "from": "U3:out",
+   "to": "U4:in",
+   "medium": "liquid",
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "混合后的气液两相进入光反应器"
+   }
+  },
+  {
+   "id": "C5",
+   "from": "U10:out",
+   "to": "U4:window",
+   "medium": "light",
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "光反应器配有 365 nm LED 光源"
+   }
+  },
+  {
+   "id": "C6",
+   "from": "U4:out",
+   "to": "U5:in",
+   "medium": "liquid",
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "反应液流出光反应器后进入冷阱"
+   }
+  },
+  {
+   "id": "C7",
+   "from": "U4:vent",
+   "to": "U11:in",
+   "medium": "gas",
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "氮气尾气从光反应器顶部排出"
+   },
+   "label": "尾气"
+  },
+  {
+   "id": "C8",
+   "from": "U5:out",
+   "to": "U6:in",
+   "medium": "liquid",
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "冷阱出口连接到紫外检测器"
+   }
+  },
+  {
+   "id": "C9",
+   "from": "U6:out",
+   "to": "U7:in",
+   "medium": "liquid",
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "检测器出口的产物进入馏分收集器"
+   }
+  },
+  {
+   "id": "C10",
+   "from": "U6:data",
+   "to": "U9:in",
+   "medium": "signal",
+   "evidence": {
+    "source": "apparatus.md",
+    "locator": "p1",
+    "quote": "通过数据线把信号传输到计算机"
+   }
+  }
+ ],
+ "legend": {
+  "show": true,
+  "position": "bottom-right"
+ }
+}

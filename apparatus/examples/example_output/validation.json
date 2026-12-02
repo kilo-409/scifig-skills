@@ -1,0 +1,209 @@
+{
+ "errors": [],
+ "warnings": [],
+ "evidence": [
+  {
+   "element": "entity:U1",
+   "label": "储液瓶",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "储液瓶中的底物溶液经蠕动泵",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:U2",
+   "label": "蠕动泵",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "底物溶液经蠕动泵以 5 mL/min 送入混合器",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:U3",
+   "label": "混合器",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "混合器同时接收来自气瓶的氮气",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:U4",
+   "label": "光反应器",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "混合后的气液两相进入光反应器",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:U5",
+   "label": "冷阱",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "反应液流出光反应器后进入冷阱",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:U6",
+   "label": "紫外检测器",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "冷阱出口连接到紫外检测器",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:U7",
+   "label": "馏分收集器",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "检测器出口的产物进入馏分收集器",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:U8",
+   "label": "氮气瓶",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "混合器同时接收来自气瓶的氮气",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:U9",
+   "label": "计算机",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "通过数据线把信号传输到计算机",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:U10",
+   "label": "LED 365 nm",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "光反应器配有 365 nm LED 光源",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "entity:U11",
+   "label": "尾气出口",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "氮气尾气从光反应器顶部排出",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:C1",
+   "label": "U1->U2",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "储液瓶中的底物溶液经蠕动泵",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:C2",
+   "label": "U2->U3",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "底物溶液经蠕动泵以 5 mL/min 送入混合器",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:C3",
+   "label": "U8->U3",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "混合器同时接收来自气瓶的氮气",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:C4",
+   "label": "U3->U4",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "混合后的气液两相进入光反应器",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:C5",
+   "label": "U10->U4",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "光反应器配有 365 nm LED 光源",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:C6",
+   "label": "U4->U5",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "反应液流出光反应器后进入冷阱",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:C7",
+   "label": "U4->U11",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "氮气尾气从光反应器顶部排出",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:C8",
+   "label": "U5->U6",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "冷阱出口连接到紫外检测器",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:C9",
+   "label": "U6->U7",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "检测器出口的产物进入馏分收集器",
+   "status": "verified",
+   "detail": ""
+  },
+  {
+   "element": "relation:C10",
+   "label": "U6->U9",
+   "source": "apparatus.md",
+   "locator": "p1",
+   "quote": "通过数据线把信号传输到计算机",
+   "status": "verified",
+   "detail": ""
+  }
+ ],
+ "numbers": [],
+ "stats": {
+  "entities": 11,
+  "relations": 10,
+  "groups": 0,
+  "relation_types": [
+   "gas",
+   "light",
+   "liquid",
+   "signal"
+  ],
+  "verified_evidence": 21,
+  "evidence_rows": 21
+ }
+}

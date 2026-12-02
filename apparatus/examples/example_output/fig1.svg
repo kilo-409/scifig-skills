@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="180.000mm" height="193.700mm" viewBox="0 0 510.236 549.071">
+<title>连续流光催化反应装置（EXAMPLE）</title>
+<desc></desc>
+<metadata><scifig:provenance xmlns:scifig="https://scifig.local/ns">{
+ &quot;fonts&quot;: {
+  &quot;cjk&quot;: &quot;Noto Sans CJK SC&quot;,
+  &quot;latin&quot;: &quot;NotoSans-Regular&quot;
+ },
+ &quot;font_cjk&quot;: &quot;Noto Sans CJK SC&quot;,
+ &quot;font_latin&quot;: &quot;NotoSans-Regular&quot;,
+ &quot;style&quot;: &quot;default&quot;
+}</scifig:provenance></metadata>
+<rect id="canvas-bg" x="0" y="0" width="510.236" height="549.071" fill="#FFFFFF"/>
+<g id="layer-nodes" inkscape:groupmode="layer" inkscape:label="nodes" class="layer-nodes">
+<rect id="port-U1-out" x="64.870" y="68.598" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U1:out"/>
+<rect id="port-U2-in" x="121.803" y="112.535" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U2:in"/>
+<rect id="port-U2-out" x="162.622" y="112.535" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U2:out"/>
+<rect id="port-U3-in_l" x="215.346" y="108.709" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U3:in_l"/>
+<rect id="port-U3-in_t" x="234.339" y="103.465" width="7.370" height="4.535" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U3:in_t"/>
+<rect id="port-U3-out" x="256.165" y="112.535" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U3:out"/>
+<rect id="port-U4-in" x="308.890" y="112.535" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U4:in"/>
+<rect id="port-U4-out" x="349.709" y="112.535" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U4:out"/>
+<rect id="port-U4-vent" x="336.953" y="103.465" width="7.370" height="4.535" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U4:vent"/>
+<rect id="port-U4-window" x="318.811" y="124.441" width="7.370" height="4.535" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U4:window"/>
+<rect id="port-U5-in" x="19.843" y="227.339" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U5:in"/>
+<rect id="port-U5-out" x="60.661" y="227.339" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U5:out"/>
+<rect id="port-U6-in" x="113.386" y="249.307" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U6:in"/>
+<rect id="port-U6-out" x="159.094" y="249.307" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U6:out"/>
+<rect id="port-U6-data" x="134.823" y="261.213" width="7.370" height="4.535" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U6:data"/>
+<rect id="port-U7-in" x="211.819" y="227.339" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U7:in"/>
+<rect id="port-U8-out" x="43.043" y="124.441" width="7.370" height="4.535" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U8:out"/>
+<rect id="port-U9-in" x="233.295" y="262.205" width="7.370" height="4.535" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U9:in"/>
+<rect id="port-U10-out" x="43.043" y="168.378" width="7.370" height="4.535" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U10:out"/>
+<rect id="port-U11-in" x="19.843" y="271.276" width="4.535" height="7.370" rx="0.850" fill="#FFFFFF" fill-opacity="1" stroke="#5A6472" stroke-width="0.450" data-role="port" data-ref="U11:in"/>
+<rect id="node-U1" x="24.051" y="59.528" width="45.354" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="U1" data-evidence="apparatus.md#p1:储液瓶中的底物溶液经蠕动泵"/>
+<rect id="node-U2" x="121.803" y="103.465" width="45.354" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="U2" data-evidence="apparatus.md#p1:底物溶液经蠕动泵以 5 mL/min 送入混合器"/>
+<rect id="node-U3" x="215.346" y="103.465" width="45.354" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="U3" data-evidence="apparatus.md#p1:混合器同时接收来自气瓶的氮气"/>
+<rect id="node-U4" x="308.890" y="103.465" width="45.354" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="U4" data-evidence="apparatus.md#p1:混合后的气液两相进入光反应器"/>
+<rect id="node-U5" x="19.843" y="218.268" width="45.354" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="U5" data-evidence="apparatus.md#p1:反应液流出光反应器后进入冷阱"/>
+<rect id="node-U6" x="113.386" y="240.236" width="50.244" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="U6" data-evidence="apparatus.md#p1:冷阱出口连接到紫外检测器"/>
+<rect id="node-U7" x="211.819" y="218.268" width="50.323" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="U7" data-evidence="apparatus.md#p1:检测器出口的产物进入馏分收集器"/>
+<rect id="node-U8" x="24.051" y="103.465" width="45.354" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="U8" data-evidence="apparatus.md#p1:混合器同时接收来自气瓶的氮气"/>
+<rect id="node-U9" x="214.303" y="262.205" width="45.354" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="U9" data-evidence="apparatus.md#p1:通过数据线把信号传输到计算机"/>
+<rect id="node-U10" x="19.843" y="147.402" width="53.772" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="U10" data-evidence="apparatus.md#p1:光反应器配有 365 nm LED 光源"/>
+<rect id="node-U11" x="19.843" y="262.205" width="45.354" height="25.512" rx="3.969" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="entity" data-ref="U11" data-evidence="apparatus.md#p1:氮气尾气从光反应器顶部排出"/>
+<polygon id="head-C1" points="121.803,116.220 113.016,119.480 113.016,112.961" fill="#0072B2" stroke="#0072B2" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="C1" data-evidence="apparatus.md#p1:储液瓶中的底物溶液经蠕动泵"/>
+<polygon id="head-C2" points="215.346,111.969 206.559,115.228 206.559,108.709" fill="#0072B2" stroke="#0072B2" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="C2" data-evidence="apparatus.md#p1:底物溶液经蠕动泵以 5 mL/min 送入混合器"/>
+<polygon id="head-C3" points="215.346,120.472 206.559,123.732 206.559,117.213" fill="#56B4E9" stroke="#56B4E9" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="C3" data-evidence="apparatus.md#p1:混合器同时接收来自气瓶的氮气"/>
+<polygon id="head-C4" points="308.890,108.567 300.102,111.827 300.102,105.307" fill="#0072B2" stroke="#0072B2" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="C4" data-evidence="apparatus.md#p1:混合后的气液两相进入光反应器"/>
+<polygon id="head-C5" points="308.890,113.669 300.102,116.929 300.102,110.409" fill="#E69F00" stroke="#E69F00" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="C5" data-evidence="apparatus.md#p1:光反应器配有 365 nm LED 光源"/>
+<polygon id="head-C6" points="65.197,226.772 73.984,223.512 73.984,230.031" fill="#0072B2" stroke="#0072B2" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="C6" data-evidence="apparatus.md#p1:反应液流出光反应器后进入冷阱"/>
+<polygon id="head-C7" points="65.197,274.961 73.984,271.701 73.984,278.220" fill="#56B4E9" stroke="#56B4E9" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="C7" data-evidence="apparatus.md#p1:氮气尾气从光反应器顶部排出"/>
+<polygon id="head-C8" points="113.386,252.992 104.598,256.252 104.598,249.732" fill="#0072B2" stroke="#0072B2" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="C8" data-evidence="apparatus.md#p1:冷阱出口连接到紫外检测器"/>
+<polygon id="head-C9" points="211.819,231.024 203.031,234.283 203.031,227.764" fill="#0072B2" stroke="#0072B2" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="C9" data-evidence="apparatus.md#p1:检测器出口的产物进入馏分收集器"/>
+<polygon id="head-C10" points="214.303,274.961 205.516,278.220 205.516,271.701" fill="#009E73" stroke="#009E73" stroke-width="0.200" stroke-linejoin="round" data-role="arrowhead" data-ref="C10" data-evidence="apparatus.md#p1:通过数据线把信号传输到计算机"/>
+<rect id="legend-box" x="416.831" y="297.921" width="73.563" height="231.307" rx="3.402" fill="#FFFFFF" fill-opacity="1" stroke="#C8CFD6" stroke-width="0.400" data-role="legend"/>
+<polygon id="legend-head-0" points="436.674,308.693 428.453,305.858 428.453,311.528" fill="#0072B2" stroke="#0072B2" stroke-width="0.200" stroke-linejoin="round" data-role="polygon"/>
+<polygon id="legend-head-1" points="436.674,323.433 428.453,320.598 428.453,326.268" fill="#56B4E9" stroke="#56B4E9" stroke-width="0.200" stroke-linejoin="round" data-role="polygon"/>
+<polygon id="legend-head-2" points="436.674,338.173 428.453,335.339 428.453,341.008" fill="#E69F00" stroke="#E69F00" stroke-width="0.200" stroke-linejoin="round" data-role="polygon"/>
+<polygon id="legend-head-3" points="436.674,352.913 428.453,350.079 428.453,355.748" fill="#009E73" stroke="#009E73" stroke-width="0.200" stroke-linejoin="round" data-role="polygon"/>
+<rect id="legend-swatch-4" x="426.469" y="363.118" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-5" x="426.469" y="377.858" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-6" x="426.469" y="392.598" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-7" x="426.469" y="407.339" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-8" x="426.469" y="422.079" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-9" x="426.469" y="436.819" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-10" x="426.469" y="451.559" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+<polygon id="legend-head-11" points="436.674,470.835 428.453,468.000 428.453,473.669" fill="#56B4E9" stroke="#56B4E9" stroke-width="0.200" stroke-linejoin="round" data-role="polygon"/>
+<rect id="legend-swatch-12" x="426.469" y="481.039" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-13" x="426.469" y="495.780" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+<rect id="legend-swatch-14" x="426.469" y="510.520" width="9.071" height="9.071" rx="1.984" fill="#FFFFFF" fill-opacity="1" stroke="#1A1A1A" stroke-width="0.700" data-role="rect"/>
+</g>
+<g id="layer-edges" inkscape:groupmode="layer" inkscape:label="edges" class="layer-edges">
+<path id="edge-C1" d="M 69.405 72.283 L 76.776 72.283 L 76.776 116.220 L 121.803 116.220" fill="none" stroke="#0072B2" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="C1" data-evidence="apparatus.md#p1:储液瓶中的底物溶液经蠕动泵"/>
+<path id="edge-C2" d="M 167.157 116.220 L 174.527 116.220 L 174.527 111.969 L 215.346 111.969" fill="none" stroke="#0072B2" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="C2" data-evidence="apparatus.md#p1:底物溶液经蠕动泵以 5 mL/min 送入混合器"/>
+<rect id="edgelabel-bg-C2" x="172.852" y="106.195" width="32.547" height="11.547" rx="0.000" fill="#FFFFFF" fill-opacity="1" stroke="none" stroke-width="0.000" data-role="edge-label-bg" data-ref="C2"/>
+<path id="edge-C3" d="M 69.405 116.220 L 76.776 116.220 L 76.776 137.480 L 207.976 137.480 L 207.976 120.472 L 215.346 120.472" fill="none" stroke="#56B4E9" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="2,1.2" data-role="relation" data-ref="C3" data-evidence="apparatus.md#p1:混合器同时接收来自气瓶的氮气"/>
+<path id="edge-C4" d="M 260.701 116.220 L 268.071 116.220 L 268.161 108.567 L 308.890 108.567" fill="none" stroke="#0072B2" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="C4" data-evidence="apparatus.md#p1:混合后的气液两相进入光反应器"/>
+<path id="edge-C5" d="M 73.614 160.157 L 301.520 160.157 L 301.520 113.669 L 308.890 113.669" fill="none" stroke="#E69F00" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="1.4,1" data-role="relation" data-ref="C5" data-evidence="apparatus.md#p1:光反应器配有 365 nm LED 光源"/>
+<path id="edge-C6" d="M 308.890 118.772 L 301.520 118.772 L 301.520 209.764 L 72.567 209.764 L 72.567 226.772 L 65.197 226.772" fill="none" stroke="#0072B2" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="C6" data-evidence="apparatus.md#p1:反应液流出光反应器后进入冷阱"/>
+<path id="edge-C7" d="M 308.890 123.874 L 301.520 123.874 L 301.520 209.764 L 72.567 209.764 L 72.567 274.961 L 65.197 274.961" fill="none" stroke="#56B4E9" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="2,1.2" data-role="relation" data-ref="C7" data-evidence="apparatus.md#p1:氮气尾气从光反应器顶部排出"/>
+<rect id="edgelabel-bg-C7" x="189.030" y="203.990" width="16.720" height="11.547" rx="0.000" fill="#FFFFFF" fill-opacity="1" stroke="none" stroke-width="0.000" data-role="edge-label-bg" data-ref="C7"/>
+<path id="edge-C8" d="M 65.197 235.276 L 72.567 235.276 L 72.567 252.992 L 113.386 252.992" fill="none" stroke="#0072B2" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="C8" data-evidence="apparatus.md#p1:冷阱出口连接到紫外检测器"/>
+<path id="edge-C9" d="M 163.630 248.740 L 171.000 248.740 L 171.000 231.024 L 211.819 231.024" fill="none" stroke="#0072B2" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="relation" data-ref="C9" data-evidence="apparatus.md#p1:检测器出口的产物进入馏分收集器"/>
+<path id="edge-C10" d="M 163.630 257.244 L 206.842 257.244 L 206.933 274.961 L 214.303 274.961" fill="none" stroke="#009E73" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="3,1,1,1" data-role="relation" data-ref="C10" data-evidence="apparatus.md#p1:通过数据线把信号传输到计算机"/>
+<path id="legend-glyph-0" d="M 426.469 308.693 L 436.674 308.693" fill="none" stroke="#0072B2" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" data-role="path"/>
+<path id="legend-glyph-1" d="M 426.469 323.433 L 436.674 323.433" fill="none" stroke="#56B4E9" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="2,1.2" data-role="path"/>
+<path id="legend-glyph-2" d="M 426.469 338.173 L 436.674 338.173" fill="none" stroke="#E69F00" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="1.4,1" data-role="path"/>
+<path id="legend-glyph-3" d="M 426.469 352.913 L 436.674 352.913" fill="none" stroke="#009E73" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="3,1,1,1" data-role="path"/>
+<path id="legend-glyph-11" d="M 426.469 470.835 L 436.674 470.835" fill="none" stroke="#56B4E9" stroke-width="0.850" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="2,1.2" data-role="path"/>
+</g>
+<g id="layer-labels" inkscape:groupmode="layer" inkscape:label="labels" class="layer-labels">
+<text id="text-U1" x="46.728" y="73.291" font-family="Noto Sans CJK SC" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="U1" data-evidence="apparatus.md#p1:储液瓶中的底物溶液经蠕动泵"><tspan x="46.728">储液瓶</tspan></text>
+<text id="text-U2" x="144.480" y="117.228" font-family="Noto Sans CJK SC" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="U2" data-evidence="apparatus.md#p1:底物溶液经蠕动泵以 5 mL/min 送入混合器"><tspan x="144.480">蠕动泵</tspan></text>
+<text id="text-U3" x="238.024" y="117.228" font-family="Noto Sans CJK SC" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="U3" data-evidence="apparatus.md#p1:混合器同时接收来自气瓶的氮气"><tspan x="238.024">混合器</tspan></text>
+<text id="text-U4" x="331.567" y="117.228" font-family="Noto Sans CJK SC" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="U4" data-evidence="apparatus.md#p1:混合后的气液两相进入光反应器"><tspan x="331.567">光反应器</tspan></text>
+<text id="text-U5" x="42.520" y="232.032" font-family="Noto Sans CJK SC" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="U5" data-evidence="apparatus.md#p1:反应液流出光反应器后进入冷阱"><tspan x="42.520">冷阱</tspan></text>
+<text id="text-U6" x="138.508" y="254.000" font-family="Noto Sans CJK SC" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="U6" data-evidence="apparatus.md#p1:冷阱出口连接到紫外检测器"><tspan x="138.508">紫外检测器</tspan></text>
+<text id="text-U7" x="236.980" y="232.032" font-family="Noto Sans CJK SC" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="U7" data-evidence="apparatus.md#p1:检测器出口的产物进入馏分收集器"><tspan x="236.980">馏分收集器</tspan></text>
+<text id="text-U8" x="46.728" y="117.228" font-family="Noto Sans CJK SC" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="U8" data-evidence="apparatus.md#p1:混合器同时接收来自气瓶的氮气"><tspan x="46.728">氮气瓶</tspan></text>
+<text id="text-U9" x="236.980" y="275.969" font-family="Noto Sans CJK SC" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="U9" data-evidence="apparatus.md#p1:通过数据线把信号传输到计算机"><tspan x="236.980">计算机</tspan></text>
+<text id="text-U10" x="46.728" y="161.165" font-family="NotoSans-Regular" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="U10" data-evidence="apparatus.md#p1:光反应器配有 365 nm LED 光源"><tspan x="46.728">LED 365 nm</tspan></text>
+<text id="text-U11" x="42.520" y="275.969" font-family="Noto Sans CJK SC" font-size="7.20" fill="#1A1A1A" text-anchor="middle" xml:space="preserve" data-role="entity" data-ref="U11" data-evidence="apparatus.md#p1:氮气尾气从光反应器顶部排出"><tspan x="42.520">尾气出口</tspan></text>
+<text id="edgelabel-C2" x="189.126" y="113.034" font-family="NotoSans-Regular" font-size="6.60" fill="#0072B2" text-anchor="middle" xml:space="preserve" data-role="edge-label" data-ref="C2" data-evidence="apparatus.md#p1:底物溶液经蠕动泵以 5 mL/min 送入混合器"><tspan x="189.126">5 mL/min</tspan></text>
+<text id="edgelabel-C7" x="197.390" y="210.830" font-family="Noto Sans CJK SC" font-size="6.60" fill="#56B4E9" text-anchor="middle" xml:space="preserve" data-role="edge-label" data-ref="C7" data-evidence="apparatus.md#p1:氮气尾气从光反应器顶部排出"><tspan x="197.390">尾气</tspan></text>
+<text id="figure-title" x="19.843" y="27.443" font-family="Noto Sans CJK SC" font-size="9.50" font-weight="bold" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="title"><tspan x="19.843">连续流光催化反应装置（EXAMPLE）</tspan></text>
+<text id="legend-text-1" x="441.209" y="309.881" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="liquid"><tspan x="441.209">液体</tspan></text>
+<text id="legend-text-2" x="441.209" y="324.621" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="gas"><tspan x="441.209">气体</tspan></text>
+<text id="legend-text-3" x="441.209" y="339.361" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="light"><tspan x="441.209">光路</tspan></text>
+<text id="legend-text-4" x="441.209" y="354.101" font-family="Noto Sans CJK SC" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="signal"><tspan x="441.209">信号</tspan></text>
+<text id="legend-text-5" x="441.209" y="368.842" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="vessel"><tspan x="441.209">vessel</tspan></text>
+<text id="legend-text-6" x="441.209" y="383.582" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="pump"><tspan x="441.209">pump</tspan></text>
+<text id="legend-text-7" x="441.209" y="398.322" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="mixer"><tspan x="441.209">mixer</tspan></text>
+<text id="legend-text-8" x="441.209" y="413.062" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="reactor"><tspan x="441.209">reactor</tspan></text>
+<text id="legend-text-9" x="441.209" y="427.802" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="trap"><tspan x="441.209">trap</tspan></text>
+<text id="legend-text-10" x="441.209" y="442.542" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="detector"><tspan x="441.209">detector</tspan></text>
+<text id="legend-text-11" x="441.209" y="457.282" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="collector"><tspan x="441.209">collector</tspan></text>
+<text id="legend-text-12" x="441.209" y="472.023" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="gas"><tspan x="441.209">gas</tspan></text>
+<text id="legend-text-13" x="441.209" y="486.763" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="computer"><tspan x="441.209">computer</tspan></text>
+<text id="legend-text-14" x="441.209" y="501.503" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="lightsource"><tspan x="441.209">lightsource</tspan></text>
+<text id="legend-text-15" x="441.209" y="516.243" font-family="NotoSans-Regular" font-size="6.60" fill="#1A1A1A" text-anchor="start" xml:space="preserve" data-role="legend-entry" data-ref="vent"><tspan x="441.209">vent</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,161 @@
+{
+ "overall": "warn",
+ "dpi": 600,
+ "formats": [
+  "svg",
+  "pdf",
+  "png"
+ ],
+ "items": [
+  {
+   "check": "style.min_font",
+   "status": "pass",
+   "detail": "body font 7.2 pt (journal floor 6 pt)",
+   "severity": "fail"
+  },
+  {
+   "check": "style.min_stroke",
+   "status": "pass",
+   "detail": "relation stroke 0.85 pt",
+   "severity": "fail"
+  },
+  {
+   "check": "apparatus.connection_endpoints",
+   "status": "pass",
+   "detail": "every pipe connects two units that exist",
+   "severity": "fail"
+  },
+  {
+   "check": "apparatus.port_declared",
+   "status": "pass",
+   "detail": "every pipe lands on a port the unit declares",
+   "severity": "fail"
+  },
+  {
+   "check": "apparatus.port_single_use",
+   "status": "pass",
+   "detail": "no single-use port receives two pipes",
+   "severity": "fail"
+  },
+  {
+   "check": "apparatus.no_self_loop",
+   "status": "pass",
+   "detail": "no unit pipes into itself",
+   "severity": "fail"
+  },
+  {
+   "check": "apparatus.pipe_traceable",
+   "status": "pass",
+   "detail": "each pipe's evidence sentence names at least one of its ends",
+   "severity": "fail"
+  },
+  {
+   "check": "apparatus.pipe_naming",
+   "status": "warn",
+   "detail": "pipe(s) ['C10', 'C3', 'C4', 'C7'] 的证据句只点到一端，另一端靠推断，建议补引文",
+   "severity": "warn"
+  },
+  {
+   "check": "apparatus.connectivity",
+   "status": "pass",
+   "detail": "every unit takes part in the flow",
+   "severity": "warn"
+  },
+  {
+   "check": "apparatus.medium_distinct",
+   "status": "pass",
+   "detail": "4 medium style(s), all distinguishable",
+   "severity": "fail"
+  },
+  {
+   "check": "steps.contiguous",
+   "status": "pass",
+   "detail": "steps numbered 1..7 without gaps",
+   "severity": "fail"
+  },
+  {
+   "check": "steps.unique",
+   "status": "pass",
+   "detail": "每个步骤号唯一",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.text_is_text",
+   "status": "pass",
+   "detail": "29 <text> elements, 0 empty; text left selectable",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.font_declared",
+   "status": "pass",
+   "detail": "font-family declared: ['Noto Sans CJK SC', 'NotoSans-Regular']",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.element_ids",
+   "status": "pass",
+   "detail": "missing element ids: nodes=[] edges=[]",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.layers",
+   "status": "pass",
+   "detail": "layer groups: ['layer-nodes', 'layer-edges', 'layer-labels']",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.physical_size",
+   "status": "pass",
+   "detail": "180.0 x 193.7 mm (canvas 180.0 x 193.7)",
+   "severity": "fail"
+  },
+  {
+   "check": "svg.no_outlined_text",
+   "status": "pass",
+   "detail": "no <font>/glyph definitions embedded",
+   "severity": "fail"
+  },
+  {
+   "check": "layout.no_overlap",
+   "status": "pass",
+   "detail": "no entity box overlaps",
+   "severity": "fail"
+  },
+  {
+   "check": "pdf.selectable_text",
+   "status": "pass",
+   "detail": "12/12 labels recoverable from PDF text layer; missing=[]",
+   "severity": "fail"
+  },
+  {
+   "check": "pdf.fonts_embedded",
+   "status": "pass",
+   "detail": "2 fonts, embedded=True; names/types=['yes']",
+   "severity": "fail"
+  },
+  {
+   "check": "pdf.page_size",
+   "status": "pass",
+   "detail": "180.0 x 193.7 mm (expected 180.0 x 193.7)",
+   "severity": "fail"
+  },
+  {
+   "check": "png.dpi",
+   "status": "pass",
+   "detail": "600 dpi (target 600)",
+   "severity": "fail"
+  },
+  {
+   "check": "png.mode",
+   "status": "pass",
+   "detail": "mode=RGB",
+   "severity": "fail"
+  },
+  {
+   "check": "png.pixels",
+   "status": "pass",
+   "detail": "4251x4575 px (expected ~4252x4576 at 600 dpi)",
+   "severity": "fail"
+  }
+ ]
+}

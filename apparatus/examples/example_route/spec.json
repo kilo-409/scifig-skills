@@ -1,0 +1,17 @@
+{"case_id":"example-route","figure_id":"fig1","kind":"technical_route",
+ "title":"技术路线（EXAMPLE）","direction":"LR",
+ "canvas":{"width_mm":180,"height_mm":120,"auto_expand":true},
+ "stages":[
+  {"id":"S1","label":"阶段一 样品前处理","goal":"获得均一悬浊液","method":"超声 30 min + 离心",
+   "input":["原始样品"],"output":["均一悬浊液"],"milestone":"M1",
+   "evidence":{"source":"plan.md","locator":"p1","quote":"第一阶段完成样品前处理"}},
+  {"id":"S2","label":"阶段二 催化测试","goal":"测定转化率","method":"可见光照射 2 h",
+   "input":["均一悬浊液"],"output":["转化率数据"],"milestone":"M2","depends_on":["S1"],
+   "evidence":{"source":"plan.md","locator":"p1","quote":"第二阶段开展催化测试"}},
+  {"id":"S3","label":"阶段三 稳定性评价","goal":"验证可重复性","method":"循环实验 5 次",
+   "input":["转化率数据"],"output":["循环稳定性曲线"],"depends_on":["S2"],
+   "evidence":{"source":"plan.md","locator":"p1","quote":"第三阶段进行稳定性评价"}},
+  {"id":"S4","label":"阶段四 数据整合","goal":"形成结论","method":"汇总与作图",
+   "input":["循环稳定性曲线"],"output":["研究结论"],"depends_on":["S3"],
+   "evidence":{"source":"plan.md","locator":"p1","quote":"第四阶段整合数据并撰写报告"}}],
+ "legend":{"show":true,"position":"bottom-right"}}
