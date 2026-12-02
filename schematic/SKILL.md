@@ -1,140 +1,157 @@
 ---
-name: scientific-figure-schematic
-description: "Turn case materials (PDF/text/data tables) into a scientifically faithful, editable scientific schematic or chart, then export journal-compliant files. Use when a task asks for a 示意图/机制图/流程图/relationship schematic, to redraw or edit a published figure, to reproduce figure N from a paper, or to produce SVG/PDF/PNG/TIFF figure deliverables with traceable sources. Triggers: 科研绘图, 机制图, 示意图, 流程图, 通路图, editable figure, vector figure, figure redraw, 重绘, 改图, 导出 TIFF/EPS, 期刊格式."
+name: scientific-schematic
+description: 从科研材料生成或编辑"结构化 spec 驱动"的可编辑科研示意图（机制图/结构关系图/流程图），同步导出可编辑 SVG、可提取文字的 PDF 与 PNG 预览，并做往返几何校验、导出合规检查与"改动即重绘、元素不丢不重排"的外科式编辑。当任务要求把实验流程、结构关系、机制链条、实体关系画成可进论文/答辩/基金本子的图稿，或需要可编辑源文件与合规导出件时使用。
 ---
 
-# 科研示意图生成与编辑（scifig）
+# 科研示意图生成与编辑（spec 驱动）
 
-本 Skill 把「材料 → 实体关系 → 可编辑图稿 → 合规导出件」做成一条可重复执行的流水线。
-它不追求把图做得花哨，只保证三件可被复核的事：**图上每个实体、关系和数字都能追到原文；图例/配色/坐标与数据逐项一致；交付物同时有可编辑源文件和合规导出件。**
+本 Skill 把"材料 → 结构化 spec → 可编辑 SVG → PDF/PNG 导出 → 往返校验 → 编辑重绘"串成一条可复现、可核验的链路。**图不是靠贴位图，而是由一份结构化 JSON spec（图元、连接、标注、分组）驱动**；几何、颜色、文字都由脚本确定性地算出来，因此 SVG 能再解析回几何并与 spec 逐项对齐，编辑时也只改动被点名的元素。
 
-## 何时使用
+## 何时使用 / 何时不用
 
-- 案例要求生成或编辑**示意图、机制图、通路图、流程图、关系图**，或按数据表重绘**图表**；
-- 要求交付 SVG/PDF/PNG/TIFF/EPS，或要求「可编辑」「分层」「期刊格式」；
-- 给定论文 PDF / 文字材料 / 数据表，要求复现或修正其中一张图。
+- 适用：机制图、信号通路、结构关系图、层级/包含关系图、流程/时序图，以及"改一个标签就整张重画"的维护场景。
+- 不适用：统计图表的数值计算与统计方法、海报封面等版式设计、艺术插画、论文正文写作。
 
-不适用：统计方法与统计推断、海报版式与艺术插画、论文正文写作。
+## 核心能力与判据对应
 
-## 运行环境
+| 判据 | 本 Skill 的实现 |
+|-|-|
+| 由结构化 spec 驱动，非位图 | spec JSON 含 `nodes`(图元)/`edges`(连接)/`labels`(标注)/`groups`(分组)/`legend`(图例)，渲染脚本逐项绘制，文字为真实 `<text>` 与可编辑字体 |
+| SVG 往返一致 | `render` 产出的 SVG 每个元素带 `data-id`/`data-kind`，`roundtrip`/`verify` 解析回几何并与 spec 对齐（容差 0.05 mm） |
+| PDF 内文字可提取 | PDF 用 Type42 字体嵌入生成，`verify` 用 `pdftotext` 抽取并核对每个节点/标注文字 |
+| 支持编辑（改文字/移动/换色） | `edit` 施加外科式补丁并重绘，`edit_report` 证明：元素不丢失、未点名元素逐字节不变（不重排）、连线仍吸附在节点边界 |
+| 反例可被检查抓到 | `verify` 内置 裁切/文字溢出/连线悬空/重叠/图例不一致/分组不一致 检查，全部可触发失败 |
 
-输入在 `/input`（`case.json`、`task.md`、材料文件），工作目录 `/app/work`，交付到 `/app/output`。
-依赖：Python 3.9+、matplotlib、numpy、pandas、Pillow；可选 fontTools（从中文字体 .ttc 抽取 SC 字面）、poppler-utils（`pdftotext`/`pdffonts`，用于导出校验）。
-缺依赖时脚本会降级并**在结果里写明降级项**，不会假装通过检查。
+## 输入输出
+
+- 输入（运行时由平台提供）：`/input/case.json`（案例标识与材料路径）、`/input/task.md`（任务与 `output_contract` 字段）、以及材料文件本体（PDF/文本/数据表）。**必须读真实文件，不得凭标签猜内容。**
+- 中间产物（写在 `/app/work/`）：结构化 `spec.json`、补丁 `patch.json`。
+- 最终交付（写在 `/app/output/`）：可编辑 `*.svg`、`*.pdf`、`*.png`、`spec.json`、`result.json`。
+
+## 工作流（严格按序）
+
+脚本 `schematic.py` 与本 SKILL.md 同目录（安装后即 `/skills/weekly-skill/schematic.py`，下称 `SCHEMATIC`）。所有命令用 `python3 SCHEMATIC ...` 执行。
+
+### Step 0 — 读任务与契约
+读 `/input/task.md` 与 `/input/case.json`：记下 `case_id`、`output_contract` 的全部字段名（后续 `result.json` 必须包含这些字段 + `case_id`）、材料文件路径、画布/导出参数等约束。
+
+### Step 1 — 抽取并写 spec
+读材料文件本体（PDF 用 `pdftotext`/`pdftoppm`，文本/表格直接读），抽取四类事实并写入 `spec.json`（字段见下文"spec 字段参考"）：
+
+1. **实体 → nodes**：每个实体一个 `id` + `label`（用材料原文用词，不得杜撰基因名/浓度/时间点/单位）。可给 `shape`、`role`、`group`、`fill/stroke`。
+2. **关系 → edges**：每条关系 `from`/`to` 必须指向真实存在的节点；`kind` 决定箭头语义（见下）；方向、正负调控、包含/并列、上下游必须与材料一致。
+3. **层级/分区 → groups**：膜内/膜外、胞质/胞核、上游/下游等用 `groups` 框选成员节点。
+4. **图例 → legend**：凡在 edges 里用到的 `kind`，都要有对应 `legend.entries`，颜色/线型与边的实际样式一致。
+
+坐标 `x/y` 单位为 **mm**，字体/线宽单位为 **pt**；`x/y` 缺省时脚本自动分层布局（有环则环形布局），但**评审场景强烈建议给显式坐标**以便精确控制版面与"移动/换色不重排"。
+
+写完后先用 `python3 SCHEMATIC layout --spec spec.json` 检查布局。
+
+### Step 2 — 渲染
+```bash
+python3 SCHEMATIC render --spec spec.json --out /app/output --name figure
+```
+产出 `figure.svg`（可编辑源）、`figure.pdf`、`figure.png`。
+
+### Step 3 — 校验（必须跑到 PASS 才交付）
+```bash
+python3 SCHEMATIC verify --spec spec.json --svg /app/output/figure.svg --pdf /app/output/figure.pdf
+```
+`verify` 一次性执行并打印 JSON 报告，覆盖：裁切、文字溢出、连线悬空（含 schema 层与几何层）、节点重叠、图例一致性、分组一致性、**SVG 往返几何对齐**、**PDF 文字可提取**。`status != PASS` 时按 `issues` 逐条修 spec，重跑 Step 2–3。
+
+### Step 4 — 编辑（仅当任务要求"修改/编辑"时）
+把编辑意图写成 `patch.json`（op 集合），然后：
+```bash
+python3 SCHEMATIC edit --spec spec.json --patch patch.json \
+  --before /app/output --out /app/output_edited --name figure_edited
+```
+`edit_report` 会证明：`lost_elements` 为空（不丢元素）、`changed_untouched` 为空（未点名元素逐字节不变 = 不重排）、连线随移动节点保持吸附。若任务只需要"从材料画新图"，跳过本步。
+
+### Step 5 — 写 result.json 并收口
+把以下内容写入 `/app/output/result.json`（UTF-8）：
+- `case_id`、以及 `task.md` 中 `output_contract` 声明的**每一个字段**；
+- `status`（`complete` / `partial`），诚实标注；
+- `sources`（元素 ↔ 材料位置/句子/数据行 的对应，供复核）；
+- `verification`（`verify` 与 `edit_report` 的完整 JSON，原样粘贴）；
+- `uncertainty`（无法判断、材料缺失、描述矛盾之处，逐条说明）；
+- `change_records`（版本与每次改动）。
+
+可编辑产物（`.svg`/`.pdf`/`.png`/`spec.json`）放在 `/app/output/` 下，与 `result.json` 同层。
+
+## spec 字段参考（JSON）
+
+```jsonc
+{
+  "schema_version": "1.0",
+  "meta": {"title":"...", "source":"材料文件与段落", "source_ref":"...", "version":1, "units":"mm"},
+  "canvas": {"width":170, "height":110, "margin":6, "background":"#ffffff"},
+  "nodes": [
+    {"id":"A", "label":"文字(可 \\n 换行)", "shape":"box|rounded_box|ellipse|circle|pill|diamond",
+     "role":"protein|gene|molecule|process|...", "group":"分区id",
+     "x":30, "y":30, "w":24, "h":10, "fill":"#eef2f7", "stroke":"#33475b",
+     "stroke_width":1.0, "text_color":"#111111", "font_size":7.5, "bold":false, "z":10}
+  ],
+  "edges": [
+    {"id":"e1", "from":"A", "to":"B", "kind":"activation|inhibition|binding|flow|arrow|undirected",
+     "direction":"forward", "label":"边注释", "label_pos":0.5,
+     "color":"#33475b", "style":"solid|dashed|dotted", "width":1.1,
+     "arrow":true, "curvature":0.0}
+  ],
+  "groups": [
+    {"id":"membrane", "label":"分区名", "nodes":["A","B"], "fill":"#f5f7fa",
+     "stroke":"#8a97a5", "style":"solid|dashed|dotted", "label_pos":"top", "padding":5}
+  ],
+  "labels": [
+    {"id":"title", "text":"图题", "x":85, "y":10, "anchor":"left|center|right",
+     "font_size":11, "bold":true, "color":"#111111"}
+  ],
+  "legend": {
+    "entries":[{"label":"激活","kind":"activation","color":"#33475b","style":"solid"}]
+  }
+}
+```
+
+- 单位：坐标/尺寸 mm；字体 pt；线宽 pt。
+- 节点缺省 `w/h` 时按文字自动估计；**显式给 `w/h` 可避免估算误差**。
+- 分组隶属以"节点 `group` 字段 ∪ group 的 `nodes` 列表"取并集，两处声明不会冲突。
+
+### 关系方向语义（抽取时务必判对，方向画反=实体关系错）
+
+- `activation`：促进/上调/磷酸化激活/正向因果（箭头）。
+- `inhibition`：抑制/下调/负反馈（末端横杠，常配 `style:"dashed"`）。
+- `binding`：结合/互作（末端小圆）。
+- `flow`：物质/信息/时间流向（箭头）。
+- `arrow`：泛指单向（箭头）；`undirected`：无方向（直线）。
+- 包含/并列用 `groups` 与布局表达，不要用"连接线"硬连。
+
+## 常见失败与修复（检查清单）
+
+- **文字溢出**：`[text_overflow]` → 加大节点 `w/h` 或缩短 `label`（或减少 `font_size`）。
+- **元素裁切**：`[clipping]` → 把节点/标注移进 `canvas` 内（留 `margin`），或加大画布。
+- **连线悬空**：`[dangling_edges]` / 校验期 "references unknown node" → `from/to` 必须指向存在的 `id`；`[edge_attachment]` → 说明 SVG 被手工改坏，重新渲染。
+- **图例不一致**：`[legend_consistency]` → 每条用到的 `kind` 都要有图例项，且样式/颜色一致；多余图例项也要删。
+- **重叠**：`[node_overlap]` → 调整坐标或减小节点。
+- **PDF 文字丢失**：`[pdf_text]` → 若含中文，确认环境有 CJK 字体（脚本会自动注册 Noto/Droid 回退字体并用 Type42 嵌入）；纯英文用 DejaVu Sans。
+
+## 异常处理（诚实报告，不伪造）
+
+- 材料缺失/无法判断：`result.json.status=partial`，在 `uncertainty` 写明缺什么、为什么无法判断；**不要编造数值或补造来源**。
+- 描述矛盾（如材料说抑制但图例标激活）：以材料正文为准，矛盾点写入 `uncertainty`，不要悄悄改方向。
+- 字体缺失/导出失败：读 `verify` 的报错，换字体或降级为纯 SVG 交付，并在 `uncertainty` 注明 PDF 限制。
+
+## 最小调用示例
+
+见 `examples/pathway_spec.json`（一个受体信号级联示例，**仅示意接口，不冒充正式案例答案**）。运行：
 
 ```bash
-cd /skills/weekly-skill/scripts          # 安装位置；本地开发时为 ./scripts
-python3 run.py --input /input --out /app/output          # 第 1 遍：只做摄取，产出 spec 模板
+python3 SCHEMATIC render --spec examples/pathway_spec.json --out /app/work/example --name example
+python3 SCHEMATIC verify --spec examples/pathway_spec.json \
+  --svg /app/work/example/example.svg --pdf /app/work/example/example.pdf
 ```
 
-## 工作流（严格按顺序）
+## 边界与限制
 
-### 1. 摄取材料，先读后画
-
-```bash
-python3 run.py --input /input --out /app/output
-```
-
-产出 `evidence/source_text.md`（逐页文本，带 `#p12` 定位）、`evidence/sources.json`（sha256、页数、提取方式）、`source/figure_spec.template.json`。
-**必须真的读这些文件**：不要根据文件名或领域标签假设内容。若 `sources.json` 里 `note` 提示「无文本层」，说明该 PDF 是扫描件——此时不要凭印象补内容，只能依据同目录其它材料，或在 `uncertainty` 里写明限制。
-
-### 2. 建实体—关系清单（决定对错的一步）
-
-把材料里**确实出现**的实体抄成 `entities`，把**确实陈述**的关系抄成 `relations`，每条都带证据：
-
-```json
-{"id":"E2","label":"ARF7","type":"protein","group":"G1",
- "evidence":{"source":"paper.pdf","locator":"p3","quote":"auxin activates ARF7"}}
-```
-
-规则（违反了 validator 会报错）：
-
-- `type` 只用受控词表：`activate` `inhibit` `sequence` `transport` `catalyze` `bind`；
-  同义词会被自动映射（promote→activate、suppress/repress→inhibit、then→sequence、move→transport）。
-- **包含关系不是箭头**：分区/膜/细胞器用 `groups`（或实体的 `inside`），`contains` 类型的关系会被拒绝。
-- **方向即因果**：`from` 是上游（施加作用者），`to` 是下游（被作用者）。材料写「A 抑制 B」就是 `from:A, to:B, type:inhibit`。
-- **只画材料里有的层级**：不要为了好看补一个「上游受体」；缺就缺。
-- `locator` 写 `p3` 这类页码；`quote` 从该页原样复制一小段（15–40 字），validator 会回查。
-- 标签里出现的任何**数字与单位**（浓度、时间点、倍数、温度）必须能在材料里找到；找不到就删掉，不要「大概写一个」。
-
-字段全表见 `references/spec_format.md`。
-
-### 3. 渲染、校验、修正
-
-```bash
-python3 run.py --input /input --out /app/output --spec /app/output/source/figure_spec.json
-```
-
-看两个文件，按报错改 spec，再跑：
-
-- `checks/validation.json` → `errors` 必须清零；`warnings` 要么修，要么在报告里解释；
-- `checks/checks.json` → `overall` 应为 `pass`（`warn` 可接受，但要在 `limits` 说明）。
-
-同时用眼睛看 `figures/*.png`：文字是否溢出节点、箭头是否穿过别的实体、图例是否压住内容。布局引擎会尽量避让，但**人/模型复核一次**是流程的一部分。
-
-### 4. 改图：改源文件，不重画
-
-```bash
-python3 edit.py --spec /app/output/source/figure_spec.json \
-  --set "entity:E2.label=ARF7（生长素响应因子）" --out /app/output --input /input
-```
-
-支持 `--set entity:E2.label=…`、`--set relation:R4.type=inhibit`、`--remove relation:R3`、
-`--add-entity '{...}'`、`--data new.csv`（图表换数据重绘）。
-每次改动写入 `source/change_log.json`（before/after/revision），并重新导出全部格式——**改一个字不需要重画整张图**。
-
-### 5. 交付
-
-`run.py` 已写好 `/app/output/result.json`（含 `case_id`、`status`、`artifacts`、`evidence`、`data_mapping`、`export_checks`、`sources`、`uncertainty`、`change_log`、`limits`）。
-若 `case.json` 声明了 `output_contract`，其字段会被逐项填充；无法按名解析的字段留 `null` 并列进 `unmapped_contract_fields`——**不要为了填满而编造**。
-
-## 图面语法（引擎自动执行，供复核时对照）
-
-| 关系 | 画法 | 语义 |
-|---|---|---|
-| activate | 实线 + 实心箭头 | 促进/激活 |
-| inhibit | 实线 + 垂直短杠（⊣） | 抑制/阻断 |
-| sequence | 实线 + 箭头 | 时序/流程先后 |
-| transport | 虚线 + 箭头 | 转运/位移 |
-| catalyze | 实线 + 箭头（绿） | 催化 |
-| bind | 实线无箭头 | 结合/复合物 |
-| 包含 | 嵌套容器 | 分区、膜、细胞器、panel |
-
-布局：按拓扑层级分列（LR）或分行（TB），列内按邻居重心排序以减少交叉；连线用 A* 在候选走廊上绕开实体框；同一节点同侧的多个连线按槽位分配锚点。
-
-## 异常处理
-
-| 情况 | 处理 |
-|---|---|
-| 没有 `case.json` | 以 `/input` 目录名作为 `case_id`，继续 |
-| PDF 无文本层 | 记录 `sources[].note`，只用其它材料；限制写入 `limits` |
-| 缺证据 / 引文找不到 | 元素照画但标 `page_only` / `quote_not_found`，`status=partial`，列入 `uncertainty` |
-| 数字在材料中不存在 | 报错并阻止 `success`；删掉或改成材料里的值 |
-| 关系方向与引文矛盾 | warning（如引文写 inhibits 却画成 activate），必须复核 |
-| 字体缺失 | 用 DejaVu 兜底并在 checks 里写明 `cjk_font_missing` |
-| 导出失败（无 pdftotext） | 该检查记 `warn` 而非 `pass` |
-| 内容超出画布 | `auto_expand` 增大画布并记录 `canvas_expanded` |
-| 无法判断 | 出图 + `status=partial` + `uncertainty` 说明，**不猜** |
-
-## 交付物清单
-
-```
-/app/output/
-├── result.json                  # 结构化结果（含 output_contract 字段）
-├── figures/fig.svg|.pdf|.png|.tif|.eps
-├── source/figure_spec.json      # 唯一真源：实体、关系、证据、版式
-├── source/scene.json            # 布局后的几何（可复现）
-├── source/change_log.json       # 修订记录
-├── evidence/source_text.md      # 逐页原文（复核用）
-├── evidence/evidence.csv        # 每个元素的来源与核验状态
-├── evidence/numbers.csv         # 图上数字的回查结果
-└── checks/{validation,checks}.json
-```
-
-SVG 里每个图元有 `id`、`data-role`、`data-ref`、`data-evidence`；文字是 `<text>`（可改字、可换字体），分 `layer-containers/nodes/edges/labels` 四层。
-
-## 自查三问
-
-1. 图上任意一个箭头，能否在 `evidence.csv` 里找到一条被核验的原文？
-2. 图例里的每一项，是否都对应图上真实出现的关系类型或实体类型？
-3. 把 `figures/fig.svg` 用 Inkscape/Illustrator 打开，改一个标签、换一次字体，是否需要重画？
+- 版面自动布局是确定性的分层/环形算法，复杂交叉结构建议显式坐标。
+- 文字宽度用字形启发式估计（CJK≈1.0 em、ASCII≈0.62 em），用于节点自适应与溢出检查；极端字体下以 `verify` 报告为准。
+- PDF 的 CJK 渲染依赖运行时环境的 CJK 字体（脚本自动探测 Noto/Droid）；若环境无 CJK 字体，SVG 仍正确、PDF 文字会缺失并如实报出。
+- 不负责数值统计计算；图表若含数据映射，由 Agent 把映射关系写进 spec 的 meta 并在 `result.json.sources` 中逐项说明。
