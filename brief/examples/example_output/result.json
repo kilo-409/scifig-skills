@@ -1,0 +1,230 @@
+{
+ "case_id": "example-brief",
+ "status": "success",
+ "artifacts": {
+  "pptx": "/tmp/fp3/out/deck.pptx",
+  "script": "/tmp/fp3/out/讲稿与问答单.md",
+  "preview_pdf": "/tmp/fp3/out/preview/deck.pdf",
+  "preview_png": "/tmp/fp3/out/preview/slide-01.png"
+ },
+ "primary_result": {
+  "slides": 12,
+  "main_slides": 9,
+  "backup_slides": 2,
+  "qa_items": 4,
+  "runtime_minutes": 13.8,
+  "overall_checks": "pass"
+ },
+ "talk_plan": {
+  "minutes": 15.0,
+  "total_seconds": 900,
+  "main_seconds": 828,
+  "background_share": 0.155,
+  "background_target": 0.18,
+  "slides": 9,
+  "qa": 4,
+  "backup": 2,
+  "per_minute_slides": 0.6
+ },
+ "export_checks": {
+  "overall": "pass",
+  "items": [
+   {
+    "check": "plan.time_budget",
+    "status": "pass",
+    "detail": "主线 9 页共 13.8 分钟，与 15.0 分钟的报告匹配",
+    "severity": "fail"
+   },
+   {
+    "check": "plan.audience_background",
+    "status": "pass",
+    "detail": "听众先验 medium，背景占 16%（目标 18%）",
+    "severity": "warn"
+   },
+   {
+    "check": "plan.narrative_order",
+    "status": "pass",
+    "detail": "阶段按 问题→方法→结果→讨论 推进，无回跳",
+    "severity": "warn"
+   },
+   {
+    "check": "plan.claim_per_slide",
+    "status": "pass",
+    "detail": "每页一句可讲结论",
+    "severity": "warn"
+   },
+   {
+    "check": "plan.evidence_sourced",
+    "status": "pass",
+    "detail": "每页主张都标了源定位",
+    "severity": "fail"
+   },
+   {
+    "check": "plan.evidence_tiered",
+    "status": "pass",
+    "detail": "每页标注证据强度",
+    "severity": "warn"
+   },
+   {
+    "check": "plan.tier_matches_wording",
+    "status": "pass",
+    "detail": "强度标签与原文措辞一致",
+    "severity": "fail"
+   },
+   {
+    "check": "plan.qa_coverage",
+    "status": "pass",
+    "detail": "问答覆盖 4 类（机制/数据/对照/局限）",
+    "severity": "warn"
+   },
+   {
+    "check": "plan.qa_points_to_slide",
+    "status": "pass",
+    "detail": "每条回答都指向存在的页",
+    "severity": "fail"
+   },
+   {
+    "check": "plan.qa_answers_substantive",
+    "status": "pass",
+    "detail": "回答给了口径而不是复述问题",
+    "severity": "warn"
+   },
+   {
+    "check": "plan.goal_checkable",
+    "status": "pass",
+    "detail": "目标写成 3 条可事后检验的判据",
+    "severity": "warn"
+   },
+   {
+    "check": "plan.backup_slides",
+    "status": "pass",
+    "detail": "2 张备用页，放在主线之后不占讲述时间",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.slide_count",
+    "status": "pass",
+    "detail": "12 slides against a target of 11",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.one_claim_per_slide",
+    "status": "pass",
+    "detail": "every content slide states one claim in its subtitle",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.notes_present",
+    "status": "pass",
+    "detail": "every slide carries speaker notes",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.notes_add_value",
+    "status": "pass",
+    "detail": "notes add talk-track rather than repeating the bullets",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.source_locator",
+    "status": "pass",
+    "detail": "every content slide carries a source locator",
+    "severity": "fail"
+   },
+   {
+    "check": "deck.numbers_traceable",
+    "status": "pass",
+    "detail": "every number on the slides appears in the source material",
+    "severity": "fail"
+   },
+   {
+    "check": "deck.figures_resolve",
+    "status": "pass",
+    "detail": "every referenced figure file exists",
+    "severity": "fail"
+   },
+   {
+    "check": "deck.text_fits",
+    "status": "pass",
+    "detail": "body text fits its box at the declared size",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.font_floor",
+    "status": "pass",
+    "detail": "body text ≥ 18 pt",
+    "severity": "warn"
+   },
+   {
+    "check": "pptx.package_parts",
+    "status": "pass",
+    "detail": "64 parts incl. master/layout/theme",
+    "severity": "fail"
+   },
+   {
+    "check": "pptx.slides_match_spec",
+    "status": "pass",
+    "detail": "12 slide parts for 12 spec slides",
+    "severity": "fail"
+   },
+   {
+    "check": "pptx.notes_parts",
+    "status": "pass",
+    "detail": "12 notes parts",
+    "severity": "warn"
+   },
+   {
+    "check": "deck.opens_and_renders",
+    "status": "pass",
+    "detail": "LibreOffice rendered 12 page(s) from the .pptx",
+    "severity": "fail"
+   },
+   {
+    "check": "deck.text_recoverable",
+    "status": "pass",
+    "detail": "12/12 slide titles readable from the rendered PDF",
+    "severity": "warn"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "slide": 1,
+   "source": "p1 第 1 段"
+  },
+  {
+   "slide": 2,
+   "source": "p1 第 1 段"
+  },
+  {
+   "slide": 3,
+   "source": "p1 第 2–3 段"
+  },
+  {
+   "slide": 4,
+   "source": "p1 第 4 段"
+  },
+  {
+   "slide": 5,
+   "source": "p1 第 4 段；图 2"
+  },
+  {
+   "slide": 6,
+   "source": "p1 第 5 段"
+  },
+  {
+   "slide": 7,
+   "source": "p1 第 6 段"
+  },
+  {
+   "slide": 8,
+   "source": "材料未覆盖，属自述限制"
+  },
+  {
+   "slide": 9,
+   "source": "p1 全文"
+  }
+ ],
+ "uncertainty": [],
+ "limits": []
+}
