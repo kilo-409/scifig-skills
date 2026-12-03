@@ -1,0 +1,32 @@
+{
+  "schema_version": "4.0",
+  "meta": {
+    "title": "EGFR-MAPK-STAT signaling with negative feedback",
+    "source": "mechanism skill minimal example (not a real case answer)",
+    "declared_species": ["Hs"]
+  },
+  "canvas": { "width": 180, "height": 140, "margin": 5, "background": "#ffffff" },
+  "compartments": [
+    { "id": "extracellular", "label": "Extracellular", "type": "region", "x": 5, "y": 5, "w": 170, "h": 24, "fill": "#e8f4fd", "stroke": "#4a90d9" },
+    { "id": "membrane", "label": "Plasma membrane", "type": "membrane", "x": 5, "y": 29, "w": 170, "h": 8, "fill": "#fff3cd", "stroke": "#b58900" },
+    { "id": "cytoplasm", "label": "Cytoplasm", "type": "region", "x": 5, "y": 37, "w": 170, "h": 55, "fill": "#f2f5f8", "stroke": "#9aa5b1" },
+    { "id": "nucleus", "label": "Nucleus", "type": "region", "x": 55, "y": 92, "w": 120, "h": 43, "fill": "#f5eef8", "stroke": "#8e6fb5" }
+  ],
+  "entities": [
+    { "id": "egf",   "name": "EGF",   "type": "protein",  "species": "Hs", "compartment": "extracellular", "x": 30,  "y": 17, "w": 22, "h": 12, "shape": "rounded_box" },
+    { "id": "egfr",  "name": "EGFR",  "type": "protein",  "species": "Hs", "aliases": ["ERBB1", "HER1"], "compartment": "membrane", "x": 60,  "y": 33, "w": 24, "h": 12, "shape": "rounded_box" },
+    { "id": "mapk",  "name": "MAPK",  "type": "protein",  "species": "Hs", "compartment": "cytoplasm", "x": 72,  "y": 60, "w": 24, "h": 12, "shape": "rounded_box" },
+    { "id": "stat3c","name": "STAT3", "type": "protein",  "species": "Hs", "compartment": "cytoplasm", "x": 120, "y": 60, "w": 26, "h": 12, "shape": "rounded_box" },
+    { "id": "stat3n","name": "STAT3", "type": "protein",  "species": "Hs", "aliases": ["pSTAT3"], "compartment": "nucleus", "x": 90,  "y": 112, "w": 26, "h": 12, "shape": "rounded_box" },
+    { "id": "myc",   "name": "MYC",   "type": "gene",     "species": "Hs", "compartment": "nucleus", "x": 140, "y": 112, "w": 22, "h": 12, "shape": "rounded_box" }
+  ],
+  "relations": [
+    { "id": "r1", "from": "egf",   "to": "egfr",  "kind": "binding",         "label": "binds" },
+    { "id": "r2", "from": "egfr",  "to": "mapk",  "kind": "activation",      "label": "activates" },
+    { "id": "r3", "from": "mapk",  "to": "stat3c","kind": "phosphorylation", "label": "phosphorylates" },
+    { "id": "r4", "from": "stat3c","to": "stat3n","kind": "translocation",   "label": "translocates" },
+    { "id": "r5", "from": "stat3n","to": "myc",   "kind": "activation",      "label": "induces" },
+    { "id": "r6", "from": "mapk",  "to": "egfr",  "kind": "inhibition",      "label": "negative feedback", "polarity": "negative" }
+  ],
+  "labels": []
+}
