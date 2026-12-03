@@ -1,0 +1,283 @@
+{
+  "schema_version": "2.0",
+  "meta": {
+    "title": "Continuous liquid-feed reactor system + analysis route",
+    "source": "schematic skill minimal example (not a real case answer)",
+    "source_ref": "example only",
+    "version": 1,
+    "units": "mm"
+  },
+  "canvas": {
+    "width": 180,
+    "height": 160,
+    "margin": 6,
+    "background": "#ffffff"
+  },
+  "components": [
+    {
+      "id": "tank",
+      "label": "Feed\ntank",
+      "shape": "rounded_box",
+      "x": 28,
+      "y": 40,
+      "w": 22,
+      "h": 20,
+      "ports": [
+        {
+          "id": "out",
+          "name": "out",
+          "side": "right",
+          "direction": "out",
+          "medium": "liquid"
+        }
+      ]
+    },
+    {
+      "id": "pump",
+      "label": "Pump",
+      "shape": "rounded_box",
+      "x": 64,
+      "y": 40,
+      "w": 22,
+      "h": 16,
+      "ports": [
+        {
+          "id": "in",
+          "name": "in",
+          "side": "left",
+          "direction": "in",
+          "medium": "liquid"
+        },
+        {
+          "id": "out",
+          "name": "out",
+          "side": "right",
+          "direction": "out",
+          "medium": "liquid"
+        }
+      ]
+    },
+    {
+      "id": "reactor",
+      "label": "Reactor",
+      "shape": "rounded_box",
+      "x": 104,
+      "y": 40,
+      "w": 32,
+      "h": 26,
+      "ports": [
+        {
+          "id": "in",
+          "name": "in",
+          "side": "left",
+          "direction": "in",
+          "medium": "liquid"
+        },
+        {
+          "id": "out",
+          "name": "out",
+          "side": "right",
+          "direction": "out",
+          "medium": "liquid"
+        },
+        {
+          "id": "heat_in",
+          "name": "heat in",
+          "side": "top",
+          "direction": "in",
+          "medium": "heat"
+        }
+      ]
+    },
+    {
+      "id": "separator",
+      "label": "Separator",
+      "shape": "rounded_box",
+      "x": 148,
+      "y": 40,
+      "w": 24,
+      "h": 26,
+      "ports": [
+        {
+          "id": "in",
+          "name": "in",
+          "side": "left",
+          "direction": "in",
+          "medium": "liquid"
+        },
+        {
+          "id": "out_top",
+          "name": "gas out",
+          "side": "top",
+          "direction": "out",
+          "medium": "gas"
+        },
+        {
+          "id": "out_bot",
+          "name": "liquid out",
+          "side": "bottom",
+          "direction": "out",
+          "medium": "liquid"
+        }
+      ]
+    },
+    {
+      "id": "heater",
+      "label": "Heater",
+      "shape": "rounded_box",
+      "x": 104,
+      "y": 15,
+      "w": 26,
+      "h": 12,
+      "ports": [
+        {
+          "id": "out",
+          "name": "heat out",
+          "side": "bottom",
+          "direction": "out",
+          "medium": "heat"
+        }
+      ]
+    },
+    {
+      "id": "gas_collector",
+      "label": "Gas\ncollector",
+      "shape": "rounded_box",
+      "x": 148,
+      "y": 15,
+      "w": 26,
+      "h": 13,
+      "ports": [
+        {
+          "id": "in",
+          "name": "in",
+          "side": "bottom",
+          "direction": "in",
+          "medium": "gas"
+        }
+      ]
+    },
+    {
+      "id": "product_tank",
+      "label": "Product\ntank",
+      "shape": "rounded_box",
+      "x": 148,
+      "y": 82,
+      "w": 26,
+      "h": 13,
+      "ports": [
+        {
+          "id": "in",
+          "name": "in",
+          "side": "top",
+          "direction": "in",
+          "medium": "liquid"
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "c1",
+      "from": "tank.out",
+      "to": "pump.in",
+      "medium": "liquid",
+      "label": "feed"
+    },
+    {
+      "id": "c2",
+      "from": "pump.out",
+      "to": "reactor.in",
+      "medium": "liquid",
+      "label": "feed"
+    },
+    {
+      "id": "c3",
+      "from": "reactor.out",
+      "to": "separator.in",
+      "medium": "liquid",
+      "label": "crude"
+    },
+    {
+      "id": "c4",
+      "from": "heater.out",
+      "to": "reactor.heat_in",
+      "medium": "heat",
+      "label": "heating"
+    },
+    {
+      "id": "c5",
+      "from": "separator.out_top",
+      "to": "gas_collector.in",
+      "medium": "gas",
+      "label": "off-gas"
+    },
+    {
+      "id": "c6",
+      "from": "separator.out_bot",
+      "to": "product_tank.in",
+      "medium": "liquid",
+      "label": "product"
+    }
+  ],
+  "stages": [
+    {
+      "id": "s1",
+      "label": "Sample\ncollection",
+      "shape": "rounded_box",
+      "x": 40,
+      "y": 132,
+      "w": 30,
+      "h": 16,
+      "is_source": true
+    },
+    {
+      "id": "s2",
+      "label": "Extraction",
+      "shape": "rounded_box",
+      "x": 90,
+      "y": 132,
+      "w": 28,
+      "h": 14
+    },
+    {
+      "id": "s3",
+      "label": "Analysis",
+      "shape": "rounded_box",
+      "x": 138,
+      "y": 132,
+      "w": 26,
+      "h": 14,
+      "is_sink": true
+    }
+  ],
+  "route_edges": [
+    {
+      "id": "r1",
+      "from": "s1",
+      "to": "s2",
+      "label": "extract"
+    },
+    {
+      "id": "r2",
+      "from": "s2",
+      "to": "s3",
+      "label": "analyze"
+    }
+  ],
+  "labels": [
+    {
+      "id": "title",
+      "text": "Continuous reactor system and analysis route",
+      "x": 90,
+      "y": 118,
+      "anchor": "center",
+      "font_size": 10,
+      "bold": true
+    }
+  ],
+  "legend": {
+    "x": null,
+    "y": null
+  }
+}
