@@ -1,0 +1,30 @@
+{
+  "schema_version": "3.0",
+  "meta": {
+    "title": "Catalytic cascade to a bioactive scaffold",
+    "source": "graphical abstract skill minimal example (not a real case answer)",
+    "source_ref": "example only",
+    "version": 1
+  },
+  "journal": "Elsevier",
+  "conclusion": "A catalytic cascade turns feedstock into a bioactive scaffold.",
+  "panels": [
+    { "id": "p1", "title": "Feedstock", "caption": "cheap, abundant", "x": 18, "y": 42, "w": 28, "h": 26, "fill": "#eef2f7" },
+    { "id": "p2", "title": "Activation", "caption": "catalyst A", "x": 50, "y": 42, "w": 28, "h": 26, "fill": "#fdeee2" },
+    { "id": "p3", "title": "Cascade", "caption": "catalyst B", "x": 82, "y": 42, "w": 28, "h": 26, "fill": "#e7f2e4" },
+    { "id": "p4", "title": "Scaffold", "caption": "bioactive", "x": 114, "y": 42, "w": 28, "h": 26, "fill": "#e8e6f5" }
+  ],
+  "arrows": [
+    { "id": "a1", "from": "p1", "to": "p2" },
+    { "id": "a2", "from": "p2", "to": "p3" },
+    { "id": "a3", "from": "p3", "to": "p4" }
+  ],
+  "legend": {
+    "entries": [
+      { "label": "catalyst A", "swatch": "#d62728" },
+      { "label": "catalyst B", "swatch": "#2ca02c" }
+    ]
+  },
+  "footnote": "Conditions: 25 °C, 1 atm, 24 h; isolated yields (n=3).",
+  "labels": []
+}
